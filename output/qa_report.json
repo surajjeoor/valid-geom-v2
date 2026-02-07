@@ -1,0 +1,4240 @@
+{
+  "report_metadata": {
+    "generated_at": "2026-02-07T03:03:29.158003",
+    "tool": "Geometry QA Validator v1.0",
+    "description": "Automated quality assurance for cartographic vector data"
+  },
+  "dataset_summary": {
+    "total_geometries": 54,
+    "total_vertices": 265,
+    "total_length": 972.17,
+    "avg_length": 18.0,
+    "avg_vertices": 4.9
+  },
+  "validation_summary": {
+    "total_findings": 155,
+    "by_error_type": {
+      "gap": 123,
+      "short_segment": 3,
+      "dangling_node": 21,
+      "ml_anomaly": 8
+    },
+    "by_severity": {
+      "HIGH": 123,
+      "LOW": 24,
+      "MEDIUM": 8
+    },
+    "pass": false
+  },
+  "findings": [
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        1,
+        2
+      ],
+      "location": {
+        "x": 7229.536526,
+        "y": 8691.3069445
+      },
+      "description": "Near-miss gap of 1.4284 units between geometry 1 (start) and geometry 2 (start)",
+      "details": {
+        "distance": 1.428367,
+        "endpoint_a": {
+          "geom_id": 1,
+          "position": "start",
+          "x": 7228.943036,
+          "y": 8691.70422
+        },
+        "endpoint_b": {
+          "geom_id": 2,
+          "position": "start",
+          "x": 7230.130016,
+          "y": 8690.909669
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        1,
+        6
+      ],
+      "location": {
+        "x": 7229.536526,
+        "y": 8691.3069445
+      },
+      "description": "Near-miss gap of 1.4284 units between geometry 1 (start) and geometry 6 (start)",
+      "details": {
+        "distance": 1.428367,
+        "endpoint_a": {
+          "geom_id": 1,
+          "position": "start",
+          "x": 7228.943036,
+          "y": 8691.70422
+        },
+        "endpoint_b": {
+          "geom_id": 6,
+          "position": "start",
+          "x": 7230.130016,
+          "y": 8690.909669
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        1,
+        8
+      ],
+      "location": {
+        "x": 7229.536526,
+        "y": 8691.3069445
+      },
+      "description": "Near-miss gap of 1.4284 units between geometry 1 (start) and geometry 8 (end)",
+      "details": {
+        "distance": 1.428367,
+        "endpoint_a": {
+          "geom_id": 1,
+          "position": "start",
+          "x": 7228.943036,
+          "y": 8691.70422
+        },
+        "endpoint_b": {
+          "geom_id": 8,
+          "position": "end",
+          "x": 7230.130016,
+          "y": 8690.909669
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        1,
+        2
+      ],
+      "location": {
+        "x": 7230.1969420000005,
+        "y": 8691.6057445
+      },
+      "description": "Near-miss gap of 1.3986 units between geometry 1 (end) and geometry 2 (start)",
+      "details": {
+        "distance": 1.398571,
+        "endpoint_a": {
+          "geom_id": 1,
+          "position": "end",
+          "x": 7230.263868,
+          "y": 8692.30182
+        },
+        "endpoint_b": {
+          "geom_id": 2,
+          "position": "start",
+          "x": 7230.130016,
+          "y": 8690.909669
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        1,
+        6
+      ],
+      "location": {
+        "x": 7230.1969420000005,
+        "y": 8691.6057445
+      },
+      "description": "Near-miss gap of 1.3986 units between geometry 1 (end) and geometry 6 (start)",
+      "details": {
+        "distance": 1.398571,
+        "endpoint_a": {
+          "geom_id": 1,
+          "position": "end",
+          "x": 7230.263868,
+          "y": 8692.30182
+        },
+        "endpoint_b": {
+          "geom_id": 6,
+          "position": "start",
+          "x": 7230.130016,
+          "y": 8690.909669
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        1,
+        8
+      ],
+      "location": {
+        "x": 7230.1969420000005,
+        "y": 8691.6057445
+      },
+      "description": "Near-miss gap of 1.3986 units between geometry 1 (end) and geometry 8 (end)",
+      "details": {
+        "distance": 1.398571,
+        "endpoint_a": {
+          "geom_id": 1,
+          "position": "end",
+          "x": 7230.263868,
+          "y": 8692.30182
+        },
+        "endpoint_b": {
+          "geom_id": 8,
+          "position": "end",
+          "x": 7230.130016,
+          "y": 8690.909669
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        3,
+        5
+      ],
+      "location": {
+        "x": 7233.0832064999995,
+        "y": 8684.9633765
+      },
+      "description": "Near-miss gap of 0.1399 units between geometry 3 (start) and geometry 5 (start)",
+      "details": {
+        "distance": 0.139903,
+        "endpoint_a": {
+          "geom_id": 3,
+          "position": "start",
+          "x": 7233.052082,
+          "y": 8685.026022
+        },
+        "endpoint_b": {
+          "geom_id": 5,
+          "position": "start",
+          "x": 7233.114331,
+          "y": 8684.900731
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        3,
+        6
+      ],
+      "location": {
+        "x": 7233.0832064999995,
+        "y": 8684.9633765
+      },
+      "description": "Near-miss gap of 0.1399 units between geometry 3 (end) and geometry 6 (end)",
+      "details": {
+        "distance": 0.139903,
+        "endpoint_a": {
+          "geom_id": 3,
+          "position": "end",
+          "x": 7233.114331,
+          "y": 8684.900731
+        },
+        "endpoint_b": {
+          "geom_id": 6,
+          "position": "end",
+          "x": 7233.052082,
+          "y": 8685.026022
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        4,
+        7
+      ],
+      "location": {
+        "x": 7235.6475685000005,
+        "y": 8680.751404999999
+      },
+      "description": "Near-miss gap of 1.0230 units between geometry 4 (start) and geometry 7 (end)",
+      "details": {
+        "distance": 1.023,
+        "endpoint_a": {
+          "geom_id": 4,
+          "position": "start",
+          "x": 7235.343383,
+          "y": 8681.162627
+        },
+        "endpoint_b": {
+          "geom_id": 7,
+          "position": "end",
+          "x": 7235.951754,
+          "y": 8680.340183
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        4,
+        12
+      ],
+      "location": {
+        "x": 7235.6475685000005,
+        "y": 8680.751404999999
+      },
+      "description": "Near-miss gap of 1.0230 units between geometry 4 (start) and geometry 12 (start)",
+      "details": {
+        "distance": 1.023,
+        "endpoint_a": {
+          "geom_id": 4,
+          "position": "start",
+          "x": 7235.343383,
+          "y": 8681.162627
+        },
+        "endpoint_b": {
+          "geom_id": 12,
+          "position": "start",
+          "x": 7235.951754,
+          "y": 8680.340183
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        4,
+        5
+      ],
+      "location": {
+        "x": 7235.6475685000005,
+        "y": 8680.751404999999
+      },
+      "description": "Near-miss gap of 1.0230 units between geometry 4 (end) and geometry 5 (end)",
+      "details": {
+        "distance": 1.023,
+        "endpoint_a": {
+          "geom_id": 4,
+          "position": "end",
+          "x": 7235.951754,
+          "y": 8680.340183
+        },
+        "endpoint_b": {
+          "geom_id": 5,
+          "position": "end",
+          "x": 7235.343383,
+          "y": 8681.162627
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        5,
+        6
+      ],
+      "location": {
+        "x": 7233.0832064999995,
+        "y": 8684.9633765
+      },
+      "description": "Near-miss gap of 0.1399 units between geometry 5 (start) and geometry 6 (end)",
+      "details": {
+        "distance": 0.139903,
+        "endpoint_a": {
+          "geom_id": 5,
+          "position": "start",
+          "x": 7233.114331,
+          "y": 8684.900731
+        },
+        "endpoint_b": {
+          "geom_id": 6,
+          "position": "end",
+          "x": 7233.052082,
+          "y": 8685.026022
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        5,
+        7
+      ],
+      "location": {
+        "x": 7235.6475685000005,
+        "y": 8680.751404999999
+      },
+      "description": "Near-miss gap of 1.0230 units between geometry 5 (end) and geometry 7 (end)",
+      "details": {
+        "distance": 1.023,
+        "endpoint_a": {
+          "geom_id": 5,
+          "position": "end",
+          "x": 7235.343383,
+          "y": 8681.162627
+        },
+        "endpoint_b": {
+          "geom_id": 7,
+          "position": "end",
+          "x": 7235.951754,
+          "y": 8680.340183
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        5,
+        12
+      ],
+      "location": {
+        "x": 7235.6475685000005,
+        "y": 8680.751404999999
+      },
+      "description": "Near-miss gap of 1.0230 units between geometry 5 (end) and geometry 12 (start)",
+      "details": {
+        "distance": 1.023,
+        "endpoint_a": {
+          "geom_id": 5,
+          "position": "end",
+          "x": 7235.343383,
+          "y": 8681.162627
+        },
+        "endpoint_b": {
+          "geom_id": 12,
+          "position": "start",
+          "x": 7235.951754,
+          "y": 8680.340183
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        11,
+        13
+      ],
+      "location": {
+        "x": 7178.8537985,
+        "y": 8635.616674
+      },
+      "description": "Near-miss gap of 1.3221 units between geometry 11 (start) and geometry 13 (end)",
+      "details": {
+        "distance": 1.322063,
+        "endpoint_a": {
+          "geom_id": 11,
+          "position": "start",
+          "x": 7178.488951,
+          "y": 8636.167899
+        },
+        "endpoint_b": {
+          "geom_id": 13,
+          "position": "end",
+          "x": 7179.218646,
+          "y": 8635.065449
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        11,
+        23
+      ],
+      "location": {
+        "x": 7178.8537985,
+        "y": 8635.616674
+      },
+      "description": "Near-miss gap of 1.3221 units between geometry 11 (start) and geometry 23 (end)",
+      "details": {
+        "distance": 1.322063,
+        "endpoint_a": {
+          "geom_id": 11,
+          "position": "start",
+          "x": 7178.488951,
+          "y": 8636.167899
+        },
+        "endpoint_b": {
+          "geom_id": 23,
+          "position": "end",
+          "x": 7179.218646,
+          "y": 8635.065449
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        11,
+        13
+      ],
+      "location": {
+        "x": 7179.1572475,
+        "y": 8635.679915
+      },
+      "description": "Near-miss gap of 1.2351 units between geometry 11 (end) and geometry 13 (end)",
+      "details": {
+        "distance": 1.235052,
+        "endpoint_a": {
+          "geom_id": 11,
+          "position": "end",
+          "x": 7179.095849,
+          "y": 8636.294381
+        },
+        "endpoint_b": {
+          "geom_id": 13,
+          "position": "end",
+          "x": 7179.218646,
+          "y": 8635.065449
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        11,
+        18
+      ],
+      "location": {
+        "x": 7178.7924,
+        "y": 8636.23114
+      },
+      "description": "Near-miss gap of 0.6199 units between geometry 11 (end) and geometry 18 (end)",
+      "details": {
+        "distance": 0.619938,
+        "endpoint_a": {
+          "geom_id": 11,
+          "position": "end",
+          "x": 7179.095849,
+          "y": 8636.294381
+        },
+        "endpoint_b": {
+          "geom_id": 18,
+          "position": "end",
+          "x": 7178.488951,
+          "y": 8636.167899
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        11,
+        23
+      ],
+      "location": {
+        "x": 7179.1572475,
+        "y": 8635.679915
+      },
+      "description": "Near-miss gap of 1.2351 units between geometry 11 (end) and geometry 23 (end)",
+      "details": {
+        "distance": 1.235052,
+        "endpoint_a": {
+          "geom_id": 11,
+          "position": "end",
+          "x": 7179.095849,
+          "y": 8636.294381
+        },
+        "endpoint_b": {
+          "geom_id": 23,
+          "position": "end",
+          "x": 7179.218646,
+          "y": 8635.065449
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        13,
+        18
+      ],
+      "location": {
+        "x": 7178.8537985,
+        "y": 8635.616674
+      },
+      "description": "Near-miss gap of 1.3221 units between geometry 13 (end) and geometry 18 (end)",
+      "details": {
+        "distance": 1.322063,
+        "endpoint_a": {
+          "geom_id": 13,
+          "position": "end",
+          "x": 7179.218646,
+          "y": 8635.065449
+        },
+        "endpoint_b": {
+          "geom_id": 18,
+          "position": "end",
+          "x": 7178.488951,
+          "y": 8636.167899
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        14,
+        20
+      ],
+      "location": {
+        "x": 7153.0524285,
+        "y": 8639.2769105
+      },
+      "description": "Near-miss gap of 0.6677 units between geometry 14 (start) and geometry 20 (end)",
+      "details": {
+        "distance": 0.667667,
+        "endpoint_a": {
+          "geom_id": 14,
+          "position": "start",
+          "x": 7152.922545,
+          "y": 8639.584441
+        },
+        "endpoint_b": {
+          "geom_id": 20,
+          "position": "end",
+          "x": 7153.182312,
+          "y": 8638.96938
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        14,
+        15
+      ],
+      "location": {
+        "x": 7153.0524285,
+        "y": 8639.2769105
+      },
+      "description": "Near-miss gap of 0.6677 units between geometry 14 (end) and geometry 15 (start)",
+      "details": {
+        "distance": 0.667667,
+        "endpoint_a": {
+          "geom_id": 14,
+          "position": "end",
+          "x": 7153.182312,
+          "y": 8638.96938
+        },
+        "endpoint_b": {
+          "geom_id": 15,
+          "position": "start",
+          "x": 7152.922545,
+          "y": 8639.584441
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        14,
+        24
+      ],
+      "location": {
+        "x": 7153.0524285,
+        "y": 8639.2769105
+      },
+      "description": "Near-miss gap of 0.6677 units between geometry 14 (end) and geometry 24 (start)",
+      "details": {
+        "distance": 0.667667,
+        "endpoint_a": {
+          "geom_id": 14,
+          "position": "end",
+          "x": 7153.182312,
+          "y": 8638.96938
+        },
+        "endpoint_b": {
+          "geom_id": 24,
+          "position": "start",
+          "x": 7152.922545,
+          "y": 8639.584441
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        15,
+        20
+      ],
+      "location": {
+        "x": 7153.0524285,
+        "y": 8639.2769105
+      },
+      "description": "Near-miss gap of 0.6677 units between geometry 15 (start) and geometry 20 (end)",
+      "details": {
+        "distance": 0.667667,
+        "endpoint_a": {
+          "geom_id": 15,
+          "position": "start",
+          "x": 7152.922545,
+          "y": 8639.584441
+        },
+        "endpoint_b": {
+          "geom_id": 20,
+          "position": "end",
+          "x": 7153.182312,
+          "y": 8638.96938
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        17,
+        18
+      ],
+      "location": {
+        "x": 7159.977014,
+        "y": 8627.582805999999
+      },
+      "description": "Near-miss gap of 1.4997 units between geometry 17 (start) and geometry 18 (start)",
+      "details": {
+        "distance": 1.499656,
+        "endpoint_a": {
+          "geom_id": 17,
+          "position": "start",
+          "x": 7159.331735,
+          "y": 8627.200894
+        },
+        "endpoint_b": {
+          "geom_id": 18,
+          "position": "start",
+          "x": 7160.622293,
+          "y": 8627.964718
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        17,
+        19
+      ],
+      "location": {
+        "x": 7159.933729,
+        "y": 8626.905694000001
+      },
+      "description": "Near-miss gap of 1.3410 units between geometry 17 (start) and geometry 19 (start)",
+      "details": {
+        "distance": 1.340955,
+        "endpoint_a": {
+          "geom_id": 17,
+          "position": "start",
+          "x": 7159.331735,
+          "y": 8627.200894
+        },
+        "endpoint_b": {
+          "geom_id": 19,
+          "position": "start",
+          "x": 7160.535723,
+          "y": 8626.610494
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        17,
+        23
+      ],
+      "location": {
+        "x": 7159.933729,
+        "y": 8626.905694000001
+      },
+      "description": "Near-miss gap of 1.3410 units between geometry 17 (start) and geometry 23 (start)",
+      "details": {
+        "distance": 1.340955,
+        "endpoint_a": {
+          "geom_id": 17,
+          "position": "start",
+          "x": 7159.331735,
+          "y": 8627.200894
+        },
+        "endpoint_b": {
+          "geom_id": 23,
+          "position": "start",
+          "x": 7160.535723,
+          "y": 8626.610494
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        17,
+        19
+      ],
+      "location": {
+        "x": 7160.579008000001,
+        "y": 8627.287606
+      },
+      "description": "Near-miss gap of 1.3570 units between geometry 17 (end) and geometry 19 (start)",
+      "details": {
+        "distance": 1.356988,
+        "endpoint_a": {
+          "geom_id": 17,
+          "position": "end",
+          "x": 7160.622293,
+          "y": 8627.964718
+        },
+        "endpoint_b": {
+          "geom_id": 19,
+          "position": "start",
+          "x": 7160.535723,
+          "y": 8626.610494
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        17,
+        23
+      ],
+      "location": {
+        "x": 7160.579008000001,
+        "y": 8627.287606
+      },
+      "description": "Near-miss gap of 1.3570 units between geometry 17 (end) and geometry 23 (start)",
+      "details": {
+        "distance": 1.356988,
+        "endpoint_a": {
+          "geom_id": 17,
+          "position": "end",
+          "x": 7160.622293,
+          "y": 8627.964718
+        },
+        "endpoint_b": {
+          "geom_id": 23,
+          "position": "start",
+          "x": 7160.535723,
+          "y": 8626.610494
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        17,
+        36
+      ],
+      "location": {
+        "x": 7159.977014,
+        "y": 8627.582805999999
+      },
+      "description": "Near-miss gap of 1.4997 units between geometry 17 (end) and geometry 36 (end)",
+      "details": {
+        "distance": 1.499656,
+        "endpoint_a": {
+          "geom_id": 17,
+          "position": "end",
+          "x": 7160.622293,
+          "y": 8627.964718
+        },
+        "endpoint_b": {
+          "geom_id": 36,
+          "position": "end",
+          "x": 7159.331735,
+          "y": 8627.200894
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        18,
+        19
+      ],
+      "location": {
+        "x": 7160.579008000001,
+        "y": 8627.287606
+      },
+      "description": "Near-miss gap of 1.3570 units between geometry 18 (start) and geometry 19 (start)",
+      "details": {
+        "distance": 1.356988,
+        "endpoint_a": {
+          "geom_id": 18,
+          "position": "start",
+          "x": 7160.622293,
+          "y": 8627.964718
+        },
+        "endpoint_b": {
+          "geom_id": 19,
+          "position": "start",
+          "x": 7160.535723,
+          "y": 8626.610494
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        18,
+        23
+      ],
+      "location": {
+        "x": 7160.579008000001,
+        "y": 8627.287606
+      },
+      "description": "Near-miss gap of 1.3570 units between geometry 18 (start) and geometry 23 (start)",
+      "details": {
+        "distance": 1.356988,
+        "endpoint_a": {
+          "geom_id": 18,
+          "position": "start",
+          "x": 7160.622293,
+          "y": 8627.964718
+        },
+        "endpoint_b": {
+          "geom_id": 23,
+          "position": "start",
+          "x": 7160.535723,
+          "y": 8626.610494
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        18,
+        36
+      ],
+      "location": {
+        "x": 7159.977014,
+        "y": 8627.582805999999
+      },
+      "description": "Near-miss gap of 1.4997 units between geometry 18 (start) and geometry 36 (end)",
+      "details": {
+        "distance": 1.499656,
+        "endpoint_a": {
+          "geom_id": 18,
+          "position": "start",
+          "x": 7160.622293,
+          "y": 8627.964718
+        },
+        "endpoint_b": {
+          "geom_id": 36,
+          "position": "end",
+          "x": 7159.331735,
+          "y": 8627.200894
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        18,
+        23
+      ],
+      "location": {
+        "x": 7178.8537985,
+        "y": 8635.616674
+      },
+      "description": "Near-miss gap of 1.3221 units between geometry 18 (end) and geometry 23 (end)",
+      "details": {
+        "distance": 1.322063,
+        "endpoint_a": {
+          "geom_id": 18,
+          "position": "end",
+          "x": 7178.488951,
+          "y": 8636.167899
+        },
+        "endpoint_b": {
+          "geom_id": 23,
+          "position": "end",
+          "x": 7179.218646,
+          "y": 8635.065449
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        19,
+        36
+      ],
+      "location": {
+        "x": 7159.933729,
+        "y": 8626.905694000001
+      },
+      "description": "Near-miss gap of 1.3410 units between geometry 19 (start) and geometry 36 (end)",
+      "details": {
+        "distance": 1.340955,
+        "endpoint_a": {
+          "geom_id": 19,
+          "position": "start",
+          "x": 7160.535723,
+          "y": 8626.610494
+        },
+        "endpoint_b": {
+          "geom_id": 36,
+          "position": "end",
+          "x": 7159.331735,
+          "y": 8627.200894
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        19,
+        20
+      ],
+      "location": {
+        "x": 7155.595304,
+        "y": 8634.215679
+      },
+      "description": "Near-miss gap of 0.5725 units between geometry 19 (end) and geometry 20 (start)",
+      "details": {
+        "distance": 0.572511,
+        "endpoint_a": {
+          "geom_id": 19,
+          "position": "end",
+          "x": 7155.343729,
+          "y": 8634.079106
+        },
+        "endpoint_b": {
+          "geom_id": 20,
+          "position": "start",
+          "x": 7155.846879,
+          "y": 8634.352252
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        19,
+        22
+      ],
+      "location": {
+        "x": 7155.595304,
+        "y": 8634.215679
+      },
+      "description": "Near-miss gap of 0.5725 units between geometry 19 (end) and geometry 22 (start)",
+      "details": {
+        "distance": 0.572511,
+        "endpoint_a": {
+          "geom_id": 19,
+          "position": "end",
+          "x": 7155.343729,
+          "y": 8634.079106
+        },
+        "endpoint_b": {
+          "geom_id": 22,
+          "position": "start",
+          "x": 7155.846879,
+          "y": 8634.352252
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        20,
+        21
+      ],
+      "location": {
+        "x": 7155.595304,
+        "y": 8634.215679
+      },
+      "description": "Near-miss gap of 0.5725 units between geometry 20 (start) and geometry 21 (start)",
+      "details": {
+        "distance": 0.572511,
+        "endpoint_a": {
+          "geom_id": 20,
+          "position": "start",
+          "x": 7155.846879,
+          "y": 8634.352252
+        },
+        "endpoint_b": {
+          "geom_id": 21,
+          "position": "start",
+          "x": 7155.343729,
+          "y": 8634.079106
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        20,
+        22
+      ],
+      "location": {
+        "x": 7155.595304,
+        "y": 8634.215679
+      },
+      "description": "Near-miss gap of 0.5725 units between geometry 20 (start) and geometry 22 (end)",
+      "details": {
+        "distance": 0.572511,
+        "endpoint_a": {
+          "geom_id": 20,
+          "position": "start",
+          "x": 7155.846879,
+          "y": 8634.352252
+        },
+        "endpoint_b": {
+          "geom_id": 22,
+          "position": "end",
+          "x": 7155.343729,
+          "y": 8634.079106
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        20,
+        37
+      ],
+      "location": {
+        "x": 7155.595304,
+        "y": 8634.215679
+      },
+      "description": "Near-miss gap of 0.5725 units between geometry 20 (start) and geometry 37 (start)",
+      "details": {
+        "distance": 0.572511,
+        "endpoint_a": {
+          "geom_id": 20,
+          "position": "start",
+          "x": 7155.846879,
+          "y": 8634.352252
+        },
+        "endpoint_b": {
+          "geom_id": 37,
+          "position": "start",
+          "x": 7155.343729,
+          "y": 8634.079106
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        20,
+        24
+      ],
+      "location": {
+        "x": 7153.0524285,
+        "y": 8639.2769105
+      },
+      "description": "Near-miss gap of 0.6677 units between geometry 20 (end) and geometry 24 (start)",
+      "details": {
+        "distance": 0.667667,
+        "endpoint_a": {
+          "geom_id": 20,
+          "position": "end",
+          "x": 7153.182312,
+          "y": 8638.96938
+        },
+        "endpoint_b": {
+          "geom_id": 24,
+          "position": "start",
+          "x": 7152.922545,
+          "y": 8639.584441
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        21,
+        22
+      ],
+      "location": {
+        "x": 7155.595304,
+        "y": 8634.215679
+      },
+      "description": "Near-miss gap of 0.5725 units between geometry 21 (start) and geometry 22 (start)",
+      "details": {
+        "distance": 0.572511,
+        "endpoint_a": {
+          "geom_id": 21,
+          "position": "start",
+          "x": 7155.343729,
+          "y": 8634.079106
+        },
+        "endpoint_b": {
+          "geom_id": 22,
+          "position": "start",
+          "x": 7155.846879,
+          "y": 8634.352252
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        22,
+        37
+      ],
+      "location": {
+        "x": 7155.595304,
+        "y": 8634.215679
+      },
+      "description": "Near-miss gap of 0.5725 units between geometry 22 (start) and geometry 37 (start)",
+      "details": {
+        "distance": 0.572511,
+        "endpoint_a": {
+          "geom_id": 22,
+          "position": "start",
+          "x": 7155.846879,
+          "y": 8634.352252
+        },
+        "endpoint_b": {
+          "geom_id": 37,
+          "position": "start",
+          "x": 7155.343729,
+          "y": 8634.079106
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        23,
+        36
+      ],
+      "location": {
+        "x": 7159.933729,
+        "y": 8626.905694000001
+      },
+      "description": "Near-miss gap of 1.3410 units between geometry 23 (start) and geometry 36 (end)",
+      "details": {
+        "distance": 1.340955,
+        "endpoint_a": {
+          "geom_id": 23,
+          "position": "start",
+          "x": 7160.535723,
+          "y": 8626.610494
+        },
+        "endpoint_b": {
+          "geom_id": 36,
+          "position": "end",
+          "x": 7159.331735,
+          "y": 8627.200894
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        25,
+        26
+      ],
+      "location": {
+        "x": 7098.044967,
+        "y": 8624.6172
+      },
+      "description": "Near-miss gap of 1.7704 units between geometry 25 (end) and geometry 26 (start)",
+      "details": {
+        "distance": 1.770404,
+        "endpoint_a": {
+          "geom_id": 25,
+          "position": "end",
+          "x": 7098.702406,
+          "y": 8624.024447
+        },
+        "endpoint_b": {
+          "geom_id": 26,
+          "position": "start",
+          "x": 7097.387528,
+          "y": 8625.209953
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        25,
+        27
+      ],
+      "location": {
+        "x": 7099.010447000001,
+        "y": 8623.6179875
+      },
+      "description": "Near-miss gap of 1.0200 units between geometry 25 (end) and geometry 27 (end)",
+      "details": {
+        "distance": 1.019997,
+        "endpoint_a": {
+          "geom_id": 25,
+          "position": "end",
+          "x": 7098.702406,
+          "y": 8624.024447
+        },
+        "endpoint_b": {
+          "geom_id": 27,
+          "position": "end",
+          "x": 7099.318488,
+          "y": 8623.211528
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        25,
+        28
+      ],
+      "location": {
+        "x": 7098.044967,
+        "y": 8624.6172
+      },
+      "description": "Near-miss gap of 1.7704 units between geometry 25 (end) and geometry 28 (start)",
+      "details": {
+        "distance": 1.770404,
+        "endpoint_a": {
+          "geom_id": 25,
+          "position": "end",
+          "x": 7098.702406,
+          "y": 8624.024447
+        },
+        "endpoint_b": {
+          "geom_id": 28,
+          "position": "start",
+          "x": 7097.387528,
+          "y": 8625.209953
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        25,
+        29
+      ],
+      "location": {
+        "x": 7098.044967,
+        "y": 8624.6172
+      },
+      "description": "Near-miss gap of 1.7704 units between geometry 25 (end) and geometry 29 (end)",
+      "details": {
+        "distance": 1.770404,
+        "endpoint_a": {
+          "geom_id": 25,
+          "position": "end",
+          "x": 7098.702406,
+          "y": 8624.024447
+        },
+        "endpoint_b": {
+          "geom_id": 29,
+          "position": "end",
+          "x": 7097.387528,
+          "y": 8625.209953
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        25,
+        31
+      ],
+      "location": {
+        "x": 7099.010447000001,
+        "y": 8623.6179875
+      },
+      "description": "Near-miss gap of 1.0200 units between geometry 25 (end) and geometry 31 (start)",
+      "details": {
+        "distance": 1.019997,
+        "endpoint_a": {
+          "geom_id": 25,
+          "position": "end",
+          "x": 7098.702406,
+          "y": 8624.024447
+        },
+        "endpoint_b": {
+          "geom_id": 31,
+          "position": "start",
+          "x": 7099.318488,
+          "y": 8623.211528
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        25,
+        32
+      ],
+      "location": {
+        "x": 7098.2949260000005,
+        "y": 8624.054522499999
+      },
+      "description": "Near-miss gap of 0.8172 units between geometry 25 (end) and geometry 32 (start)",
+      "details": {
+        "distance": 0.817177,
+        "endpoint_a": {
+          "geom_id": 25,
+          "position": "end",
+          "x": 7098.702406,
+          "y": 8624.024447
+        },
+        "endpoint_b": {
+          "geom_id": 32,
+          "position": "start",
+          "x": 7097.887446,
+          "y": 8624.084598
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        25,
+        34
+      ],
+      "location": {
+        "x": 7099.010447000001,
+        "y": 8623.6179875
+      },
+      "description": "Near-miss gap of 1.0200 units between geometry 25 (end) and geometry 34 (end)",
+      "details": {
+        "distance": 1.019997,
+        "endpoint_a": {
+          "geom_id": 25,
+          "position": "end",
+          "x": 7098.702406,
+          "y": 8624.024447
+        },
+        "endpoint_b": {
+          "geom_id": 34,
+          "position": "end",
+          "x": 7099.318488,
+          "y": 8623.211528
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        26,
+        27
+      ],
+      "location": {
+        "x": 7098.044967,
+        "y": 8624.6172
+      },
+      "description": "Near-miss gap of 1.7704 units between geometry 26 (start) and geometry 27 (start)",
+      "details": {
+        "distance": 1.770404,
+        "endpoint_a": {
+          "geom_id": 26,
+          "position": "start",
+          "x": 7097.387528,
+          "y": 8625.209953
+        },
+        "endpoint_b": {
+          "geom_id": 27,
+          "position": "start",
+          "x": 7098.702406,
+          "y": 8624.024447
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        26,
+        28
+      ],
+      "location": {
+        "x": 7098.044967,
+        "y": 8624.6172
+      },
+      "description": "Near-miss gap of 1.7704 units between geometry 26 (start) and geometry 28 (end)",
+      "details": {
+        "distance": 1.770404,
+        "endpoint_a": {
+          "geom_id": 26,
+          "position": "start",
+          "x": 7097.387528,
+          "y": 8625.209953
+        },
+        "endpoint_b": {
+          "geom_id": 28,
+          "position": "end",
+          "x": 7098.702406,
+          "y": 8624.024447
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        26,
+        32
+      ],
+      "location": {
+        "x": 7097.637487,
+        "y": 8624.6472755
+      },
+      "description": "Near-miss gap of 1.2314 units between geometry 26 (start) and geometry 32 (start)",
+      "details": {
+        "distance": 1.231398,
+        "endpoint_a": {
+          "geom_id": 26,
+          "position": "start",
+          "x": 7097.387528,
+          "y": 8625.209953
+        },
+        "endpoint_b": {
+          "geom_id": 32,
+          "position": "start",
+          "x": 7097.887446,
+          "y": 8624.084598
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        27,
+        28
+      ],
+      "location": {
+        "x": 7098.044967,
+        "y": 8624.6172
+      },
+      "description": "Near-miss gap of 1.7704 units between geometry 27 (start) and geometry 28 (start)",
+      "details": {
+        "distance": 1.770404,
+        "endpoint_a": {
+          "geom_id": 27,
+          "position": "start",
+          "x": 7098.702406,
+          "y": 8624.024447
+        },
+        "endpoint_b": {
+          "geom_id": 28,
+          "position": "start",
+          "x": 7097.387528,
+          "y": 8625.209953
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        27,
+        29
+      ],
+      "location": {
+        "x": 7098.044967,
+        "y": 8624.6172
+      },
+      "description": "Near-miss gap of 1.7704 units between geometry 27 (start) and geometry 29 (end)",
+      "details": {
+        "distance": 1.770404,
+        "endpoint_a": {
+          "geom_id": 27,
+          "position": "start",
+          "x": 7098.702406,
+          "y": 8624.024447
+        },
+        "endpoint_b": {
+          "geom_id": 29,
+          "position": "end",
+          "x": 7097.387528,
+          "y": 8625.209953
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        27,
+        31
+      ],
+      "location": {
+        "x": 7099.010447000001,
+        "y": 8623.6179875
+      },
+      "description": "Near-miss gap of 1.0200 units between geometry 27 (start) and geometry 31 (start)",
+      "details": {
+        "distance": 1.019997,
+        "endpoint_a": {
+          "geom_id": 27,
+          "position": "start",
+          "x": 7098.702406,
+          "y": 8624.024447
+        },
+        "endpoint_b": {
+          "geom_id": 31,
+          "position": "start",
+          "x": 7099.318488,
+          "y": 8623.211528
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        27,
+        32
+      ],
+      "location": {
+        "x": 7098.2949260000005,
+        "y": 8624.054522499999
+      },
+      "description": "Near-miss gap of 0.8172 units between geometry 27 (start) and geometry 32 (start)",
+      "details": {
+        "distance": 0.817177,
+        "endpoint_a": {
+          "geom_id": 27,
+          "position": "start",
+          "x": 7098.702406,
+          "y": 8624.024447
+        },
+        "endpoint_b": {
+          "geom_id": 32,
+          "position": "start",
+          "x": 7097.887446,
+          "y": 8624.084598
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        27,
+        34
+      ],
+      "location": {
+        "x": 7099.010447000001,
+        "y": 8623.6179875
+      },
+      "description": "Near-miss gap of 1.0200 units between geometry 27 (start) and geometry 34 (end)",
+      "details": {
+        "distance": 1.019997,
+        "endpoint_a": {
+          "geom_id": 27,
+          "position": "start",
+          "x": 7098.702406,
+          "y": 8624.024447
+        },
+        "endpoint_b": {
+          "geom_id": 34,
+          "position": "end",
+          "x": 7099.318488,
+          "y": 8623.211528
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        27,
+        28
+      ],
+      "location": {
+        "x": 7099.010447000001,
+        "y": 8623.6179875
+      },
+      "description": "Near-miss gap of 1.0200 units between geometry 27 (end) and geometry 28 (end)",
+      "details": {
+        "distance": 1.019997,
+        "endpoint_a": {
+          "geom_id": 27,
+          "position": "end",
+          "x": 7099.318488,
+          "y": 8623.211528
+        },
+        "endpoint_b": {
+          "geom_id": 28,
+          "position": "end",
+          "x": 7098.702406,
+          "y": 8624.024447
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        27,
+        32
+      ],
+      "location": {
+        "x": 7098.602967,
+        "y": 8623.648063
+      },
+      "description": "Near-miss gap of 1.6763 units between geometry 27 (end) and geometry 32 (start)",
+      "details": {
+        "distance": 1.676345,
+        "endpoint_a": {
+          "geom_id": 27,
+          "position": "end",
+          "x": 7099.318488,
+          "y": 8623.211528
+        },
+        "endpoint_b": {
+          "geom_id": 32,
+          "position": "start",
+          "x": 7097.887446,
+          "y": 8624.084598
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        28,
+        32
+      ],
+      "location": {
+        "x": 7097.637487,
+        "y": 8624.6472755
+      },
+      "description": "Near-miss gap of 1.2314 units between geometry 28 (start) and geometry 32 (start)",
+      "details": {
+        "distance": 1.231398,
+        "endpoint_a": {
+          "geom_id": 28,
+          "position": "start",
+          "x": 7097.387528,
+          "y": 8625.209953
+        },
+        "endpoint_b": {
+          "geom_id": 32,
+          "position": "start",
+          "x": 7097.887446,
+          "y": 8624.084598
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        28,
+        29
+      ],
+      "location": {
+        "x": 7098.044967,
+        "y": 8624.6172
+      },
+      "description": "Near-miss gap of 1.7704 units between geometry 28 (end) and geometry 29 (end)",
+      "details": {
+        "distance": 1.770404,
+        "endpoint_a": {
+          "geom_id": 28,
+          "position": "end",
+          "x": 7098.702406,
+          "y": 8624.024447
+        },
+        "endpoint_b": {
+          "geom_id": 29,
+          "position": "end",
+          "x": 7097.387528,
+          "y": 8625.209953
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        28,
+        31
+      ],
+      "location": {
+        "x": 7099.010447000001,
+        "y": 8623.6179875
+      },
+      "description": "Near-miss gap of 1.0200 units between geometry 28 (end) and geometry 31 (start)",
+      "details": {
+        "distance": 1.019997,
+        "endpoint_a": {
+          "geom_id": 28,
+          "position": "end",
+          "x": 7098.702406,
+          "y": 8624.024447
+        },
+        "endpoint_b": {
+          "geom_id": 31,
+          "position": "start",
+          "x": 7099.318488,
+          "y": 8623.211528
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        28,
+        32
+      ],
+      "location": {
+        "x": 7098.2949260000005,
+        "y": 8624.054522499999
+      },
+      "description": "Near-miss gap of 0.8172 units between geometry 28 (end) and geometry 32 (start)",
+      "details": {
+        "distance": 0.817177,
+        "endpoint_a": {
+          "geom_id": 28,
+          "position": "end",
+          "x": 7098.702406,
+          "y": 8624.024447
+        },
+        "endpoint_b": {
+          "geom_id": 32,
+          "position": "start",
+          "x": 7097.887446,
+          "y": 8624.084598
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        28,
+        34
+      ],
+      "location": {
+        "x": 7099.010447000001,
+        "y": 8623.6179875
+      },
+      "description": "Near-miss gap of 1.0200 units between geometry 28 (end) and geometry 34 (end)",
+      "details": {
+        "distance": 1.019997,
+        "endpoint_a": {
+          "geom_id": 28,
+          "position": "end",
+          "x": 7098.702406,
+          "y": 8624.024447
+        },
+        "endpoint_b": {
+          "geom_id": 34,
+          "position": "end",
+          "x": 7099.318488,
+          "y": 8623.211528
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        29,
+        32
+      ],
+      "location": {
+        "x": 7097.637487,
+        "y": 8624.6472755
+      },
+      "description": "Near-miss gap of 1.2314 units between geometry 29 (end) and geometry 32 (start)",
+      "details": {
+        "distance": 1.231398,
+        "endpoint_a": {
+          "geom_id": 29,
+          "position": "end",
+          "x": 7097.387528,
+          "y": 8625.209953
+        },
+        "endpoint_b": {
+          "geom_id": 32,
+          "position": "start",
+          "x": 7097.887446,
+          "y": 8624.084598
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        30,
+        39
+      ],
+      "location": {
+        "x": 7104.268856500001,
+        "y": 8612.0224155
+      },
+      "description": "Near-miss gap of 0.1897 units between geometry 30 (start) and geometry 39 (end)",
+      "details": {
+        "distance": 0.189749,
+        "endpoint_a": {
+          "geom_id": 30,
+          "position": "start",
+          "x": 7104.22662,
+          "y": 8612.10737
+        },
+        "endpoint_b": {
+          "geom_id": 39,
+          "position": "end",
+          "x": 7104.311093,
+          "y": 8611.937461
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        30,
+        31
+      ],
+      "location": {
+        "x": 7104.268856500001,
+        "y": 8612.0224155
+      },
+      "description": "Near-miss gap of 0.1897 units between geometry 30 (end) and geometry 31 (end)",
+      "details": {
+        "distance": 0.189749,
+        "endpoint_a": {
+          "geom_id": 30,
+          "position": "end",
+          "x": 7104.311093,
+          "y": 8611.937461
+        },
+        "endpoint_b": {
+          "geom_id": 31,
+          "position": "end",
+          "x": 7104.22662,
+          "y": 8612.10737
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        30,
+        48
+      ],
+      "location": {
+        "x": 7104.268856500001,
+        "y": 8612.0224155
+      },
+      "description": "Near-miss gap of 0.1897 units between geometry 30 (end) and geometry 48 (start)",
+      "details": {
+        "distance": 0.189749,
+        "endpoint_a": {
+          "geom_id": 30,
+          "position": "end",
+          "x": 7104.311093,
+          "y": 8611.937461
+        },
+        "endpoint_b": {
+          "geom_id": 48,
+          "position": "start",
+          "x": 7104.22662,
+          "y": 8612.10737
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        31,
+        32
+      ],
+      "location": {
+        "x": 7098.602967,
+        "y": 8623.648063
+      },
+      "description": "Near-miss gap of 1.6763 units between geometry 31 (start) and geometry 32 (start)",
+      "details": {
+        "distance": 1.676345,
+        "endpoint_a": {
+          "geom_id": 31,
+          "position": "start",
+          "x": 7099.318488,
+          "y": 8623.211528
+        },
+        "endpoint_b": {
+          "geom_id": 32,
+          "position": "start",
+          "x": 7097.887446,
+          "y": 8624.084598
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        31,
+        39
+      ],
+      "location": {
+        "x": 7104.268856500001,
+        "y": 8612.0224155
+      },
+      "description": "Near-miss gap of 0.1897 units between geometry 31 (end) and geometry 39 (end)",
+      "details": {
+        "distance": 0.189749,
+        "endpoint_a": {
+          "geom_id": 31,
+          "position": "end",
+          "x": 7104.22662,
+          "y": 8612.10737
+        },
+        "endpoint_b": {
+          "geom_id": 39,
+          "position": "end",
+          "x": 7104.311093,
+          "y": 8611.937461
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        32,
+        34
+      ],
+      "location": {
+        "x": 7098.602967,
+        "y": 8623.648063
+      },
+      "description": "Near-miss gap of 1.6763 units between geometry 32 (start) and geometry 34 (end)",
+      "details": {
+        "distance": 1.676345,
+        "endpoint_a": {
+          "geom_id": 32,
+          "position": "start",
+          "x": 7097.887446,
+          "y": 8624.084598
+        },
+        "endpoint_b": {
+          "geom_id": 34,
+          "position": "end",
+          "x": 7099.318488,
+          "y": 8623.211528
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        32,
+        34
+      ],
+      "location": {
+        "x": 7065.844752999999,
+        "y": 8610.509197
+      },
+      "description": "Near-miss gap of 1.6112 units between geometry 32 (end) and geometry 34 (start)",
+      "details": {
+        "distance": 1.611235,
+        "endpoint_a": {
+          "geom_id": 32,
+          "position": "end",
+          "x": 7065.840416,
+          "y": 8611.314803
+        },
+        "endpoint_b": {
+          "geom_id": 34,
+          "position": "start",
+          "x": 7065.84909,
+          "y": 8609.703591
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        32,
+        35
+      ],
+      "location": {
+        "x": 7065.844752999999,
+        "y": 8610.509197
+      },
+      "description": "Near-miss gap of 1.6112 units between geometry 32 (end) and geometry 35 (start)",
+      "details": {
+        "distance": 1.611235,
+        "endpoint_a": {
+          "geom_id": 32,
+          "position": "end",
+          "x": 7065.840416,
+          "y": 8611.314803
+        },
+        "endpoint_b": {
+          "geom_id": 35,
+          "position": "start",
+          "x": 7065.84909,
+          "y": 8609.703591
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        32,
+        35
+      ],
+      "location": {
+        "x": 7065.7164285,
+        "y": 8610.776362
+      },
+      "description": "Near-miss gap of 1.1051 units between geometry 32 (end) and geometry 35 (end)",
+      "details": {
+        "distance": 1.105064,
+        "endpoint_a": {
+          "geom_id": 32,
+          "position": "end",
+          "x": 7065.840416,
+          "y": 8611.314803
+        },
+        "endpoint_b": {
+          "geom_id": 35,
+          "position": "end",
+          "x": 7065.592441,
+          "y": 8610.237921
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        32,
+        46
+      ],
+      "location": {
+        "x": 7065.844752999999,
+        "y": 8610.509197
+      },
+      "description": "Near-miss gap of 1.6112 units between geometry 32 (end) and geometry 46 (end)",
+      "details": {
+        "distance": 1.611235,
+        "endpoint_a": {
+          "geom_id": 32,
+          "position": "end",
+          "x": 7065.840416,
+          "y": 8611.314803
+        },
+        "endpoint_b": {
+          "geom_id": 46,
+          "position": "end",
+          "x": 7065.84909,
+          "y": 8609.703591
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        33,
+        34
+      ],
+      "location": {
+        "x": 7065.844752999999,
+        "y": 8610.509197
+      },
+      "description": "Near-miss gap of 1.6112 units between geometry 33 (start) and geometry 34 (start)",
+      "details": {
+        "distance": 1.611235,
+        "endpoint_a": {
+          "geom_id": 33,
+          "position": "start",
+          "x": 7065.840416,
+          "y": 8611.314803
+        },
+        "endpoint_b": {
+          "geom_id": 34,
+          "position": "start",
+          "x": 7065.84909,
+          "y": 8609.703591
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        33,
+        35
+      ],
+      "location": {
+        "x": 7065.844752999999,
+        "y": 8610.509197
+      },
+      "description": "Near-miss gap of 1.6112 units between geometry 33 (start) and geometry 35 (start)",
+      "details": {
+        "distance": 1.611235,
+        "endpoint_a": {
+          "geom_id": 33,
+          "position": "start",
+          "x": 7065.840416,
+          "y": 8611.314803
+        },
+        "endpoint_b": {
+          "geom_id": 35,
+          "position": "start",
+          "x": 7065.84909,
+          "y": 8609.703591
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        33,
+        35
+      ],
+      "location": {
+        "x": 7065.7164285,
+        "y": 8610.776362
+      },
+      "description": "Near-miss gap of 1.1051 units between geometry 33 (start) and geometry 35 (end)",
+      "details": {
+        "distance": 1.105064,
+        "endpoint_a": {
+          "geom_id": 33,
+          "position": "start",
+          "x": 7065.840416,
+          "y": 8611.314803
+        },
+        "endpoint_b": {
+          "geom_id": 35,
+          "position": "end",
+          "x": 7065.592441,
+          "y": 8610.237921
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        33,
+        46
+      ],
+      "location": {
+        "x": 7065.844752999999,
+        "y": 8610.509197
+      },
+      "description": "Near-miss gap of 1.6112 units between geometry 33 (start) and geometry 46 (end)",
+      "details": {
+        "distance": 1.611235,
+        "endpoint_a": {
+          "geom_id": 33,
+          "position": "start",
+          "x": 7065.840416,
+          "y": 8611.314803
+        },
+        "endpoint_b": {
+          "geom_id": 46,
+          "position": "end",
+          "x": 7065.84909,
+          "y": 8609.703591
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        33,
+        34
+      ],
+      "location": {
+        "x": 7065.5895495,
+        "y": 8609.235846
+      },
+      "description": "Near-miss gap of 1.0699 units between geometry 33 (end) and geometry 34 (start)",
+      "details": {
+        "distance": 1.069854,
+        "endpoint_a": {
+          "geom_id": 33,
+          "position": "end",
+          "x": 7065.330009,
+          "y": 8608.768101
+        },
+        "endpoint_b": {
+          "geom_id": 34,
+          "position": "start",
+          "x": 7065.84909,
+          "y": 8609.703591
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        33,
+        35
+      ],
+      "location": {
+        "x": 7065.5895495,
+        "y": 8609.235846
+      },
+      "description": "Near-miss gap of 1.0699 units between geometry 33 (end) and geometry 35 (start)",
+      "details": {
+        "distance": 1.069854,
+        "endpoint_a": {
+          "geom_id": 33,
+          "position": "end",
+          "x": 7065.330009,
+          "y": 8608.768101
+        },
+        "endpoint_b": {
+          "geom_id": 35,
+          "position": "start",
+          "x": 7065.84909,
+          "y": 8609.703591
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        33,
+        35
+      ],
+      "location": {
+        "x": 7065.461225,
+        "y": 8609.503011
+      },
+      "description": "Near-miss gap of 1.4931 units between geometry 33 (end) and geometry 35 (end)",
+      "details": {
+        "distance": 1.493064,
+        "endpoint_a": {
+          "geom_id": 33,
+          "position": "end",
+          "x": 7065.330009,
+          "y": 8608.768101
+        },
+        "endpoint_b": {
+          "geom_id": 35,
+          "position": "end",
+          "x": 7065.592441,
+          "y": 8610.237921
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        33,
+        46
+      ],
+      "location": {
+        "x": 7065.5895495,
+        "y": 8609.235846
+      },
+      "description": "Near-miss gap of 1.0699 units between geometry 33 (end) and geometry 46 (end)",
+      "details": {
+        "distance": 1.069854,
+        "endpoint_a": {
+          "geom_id": 33,
+          "position": "end",
+          "x": 7065.330009,
+          "y": 8608.768101
+        },
+        "endpoint_b": {
+          "geom_id": 46,
+          "position": "end",
+          "x": 7065.84909,
+          "y": 8609.703591
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        34,
+        35
+      ],
+      "location": {
+        "x": 7065.7207655,
+        "y": 8609.970755999999
+      },
+      "description": "Near-miss gap of 0.5928 units between geometry 34 (start) and geometry 35 (end)",
+      "details": {
+        "distance": 0.592771,
+        "endpoint_a": {
+          "geom_id": 34,
+          "position": "start",
+          "x": 7065.84909,
+          "y": 8609.703591
+        },
+        "endpoint_b": {
+          "geom_id": 35,
+          "position": "end",
+          "x": 7065.592441,
+          "y": 8610.237921
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        35,
+        46
+      ],
+      "location": {
+        "x": 7065.7207655,
+        "y": 8609.970755999999
+      },
+      "description": "Near-miss gap of 0.5928 units between geometry 35 (end) and geometry 46 (end)",
+      "details": {
+        "distance": 0.592771,
+        "endpoint_a": {
+          "geom_id": 35,
+          "position": "end",
+          "x": 7065.592441,
+          "y": 8610.237921
+        },
+        "endpoint_b": {
+          "geom_id": 46,
+          "position": "end",
+          "x": 7065.84909,
+          "y": 8609.703591
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        37,
+        38
+      ],
+      "location": {
+        "x": 7106.726268,
+        "y": 8606.497748
+      },
+      "description": "Near-miss gap of 0.4980 units between geometry 37 (end) and geometry 38 (start)",
+      "details": {
+        "distance": 0.497972,
+        "endpoint_a": {
+          "geom_id": 37,
+          "position": "end",
+          "x": 7106.827238,
+          "y": 8606.270154
+        },
+        "endpoint_b": {
+          "geom_id": 38,
+          "position": "start",
+          "x": 7106.625298,
+          "y": 8606.725342
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        37,
+        39
+      ],
+      "location": {
+        "x": 7106.726268,
+        "y": 8606.497748
+      },
+      "description": "Near-miss gap of 0.4980 units between geometry 37 (end) and geometry 39 (start)",
+      "details": {
+        "distance": 0.497972,
+        "endpoint_a": {
+          "geom_id": 37,
+          "position": "end",
+          "x": 7106.827238,
+          "y": 8606.270154
+        },
+        "endpoint_b": {
+          "geom_id": 39,
+          "position": "start",
+          "x": 7106.625298,
+          "y": 8606.725342
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        38,
+        40
+      ],
+      "location": {
+        "x": 7106.726268,
+        "y": 8606.497748
+      },
+      "description": "Near-miss gap of 0.4980 units between geometry 38 (start) and geometry 40 (start)",
+      "details": {
+        "distance": 0.497972,
+        "endpoint_a": {
+          "geom_id": 38,
+          "position": "start",
+          "x": 7106.625298,
+          "y": 8606.725342
+        },
+        "endpoint_b": {
+          "geom_id": 40,
+          "position": "start",
+          "x": 7106.827238,
+          "y": 8606.270154
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        38,
+        39
+      ],
+      "location": {
+        "x": 7106.726268,
+        "y": 8606.497748
+      },
+      "description": "Near-miss gap of 0.4980 units between geometry 38 (end) and geometry 39 (start)",
+      "details": {
+        "distance": 0.497972,
+        "endpoint_a": {
+          "geom_id": 38,
+          "position": "end",
+          "x": 7106.827238,
+          "y": 8606.270154
+        },
+        "endpoint_b": {
+          "geom_id": 39,
+          "position": "start",
+          "x": 7106.625298,
+          "y": 8606.725342
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        39,
+        40
+      ],
+      "location": {
+        "x": 7106.726268,
+        "y": 8606.497748
+      },
+      "description": "Near-miss gap of 0.4980 units between geometry 39 (start) and geometry 40 (start)",
+      "details": {
+        "distance": 0.497972,
+        "endpoint_a": {
+          "geom_id": 39,
+          "position": "start",
+          "x": 7106.625298,
+          "y": 8606.725342
+        },
+        "endpoint_b": {
+          "geom_id": 40,
+          "position": "start",
+          "x": 7106.827238,
+          "y": 8606.270154
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        39,
+        48
+      ],
+      "location": {
+        "x": 7104.268856500001,
+        "y": 8612.0224155
+      },
+      "description": "Near-miss gap of 0.1897 units between geometry 39 (end) and geometry 48 (start)",
+      "details": {
+        "distance": 0.189749,
+        "endpoint_a": {
+          "geom_id": 39,
+          "position": "end",
+          "x": 7104.311093,
+          "y": 8611.937461
+        },
+        "endpoint_b": {
+          "geom_id": 48,
+          "position": "start",
+          "x": 7104.22662,
+          "y": 8612.10737
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        42,
+        45
+      ],
+      "location": {
+        "x": 7073.837433000001,
+        "y": 8592.7662995
+      },
+      "description": "Near-miss gap of 1.8743 units between geometry 42 (end) and geometry 45 (start)",
+      "details": {
+        "distance": 1.874329,
+        "endpoint_a": {
+          "geom_id": 42,
+          "position": "end",
+          "x": 7073.598444,
+          "y": 8593.672479
+        },
+        "endpoint_b": {
+          "geom_id": 45,
+          "position": "start",
+          "x": 7074.076422,
+          "y": 8591.86012
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        42,
+        46
+      ],
+      "location": {
+        "x": 7073.111197,
+        "y": 8593.8693165
+      },
+      "description": "Near-miss gap of 1.0510 units between geometry 42 (end) and geometry 46 (start)",
+      "details": {
+        "distance": 1.051008,
+        "endpoint_a": {
+          "geom_id": 42,
+          "position": "end",
+          "x": 7073.598444,
+          "y": 8593.672479
+        },
+        "endpoint_b": {
+          "geom_id": 46,
+          "position": "start",
+          "x": 7072.62395,
+          "y": 8594.066154
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        42,
+        48
+      ],
+      "location": {
+        "x": 7073.837433000001,
+        "y": 8592.7662995
+      },
+      "description": "Near-miss gap of 1.8743 units between geometry 42 (end) and geometry 48 (end)",
+      "details": {
+        "distance": 1.874329,
+        "endpoint_a": {
+          "geom_id": 42,
+          "position": "end",
+          "x": 7073.598444,
+          "y": 8593.672479
+        },
+        "endpoint_b": {
+          "geom_id": 48,
+          "position": "end",
+          "x": 7074.076422,
+          "y": 8591.86012
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        42,
+        49
+      ],
+      "location": {
+        "x": 7073.111197,
+        "y": 8593.8693165
+      },
+      "description": "Near-miss gap of 1.0510 units between geometry 42 (end) and geometry 49 (start)",
+      "details": {
+        "distance": 1.051008,
+        "endpoint_a": {
+          "geom_id": 42,
+          "position": "end",
+          "x": 7073.598444,
+          "y": 8593.672479
+        },
+        "endpoint_b": {
+          "geom_id": 49,
+          "position": "start",
+          "x": 7072.62395,
+          "y": 8594.066154
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        42,
+        49
+      ],
+      "location": {
+        "x": 7073.837433000001,
+        "y": 8592.7662995
+      },
+      "description": "Near-miss gap of 1.8743 units between geometry 42 (end) and geometry 49 (end)",
+      "details": {
+        "distance": 1.874329,
+        "endpoint_a": {
+          "geom_id": 42,
+          "position": "end",
+          "x": 7073.598444,
+          "y": 8593.672479
+        },
+        "endpoint_b": {
+          "geom_id": 49,
+          "position": "end",
+          "x": 7074.076422,
+          "y": 8591.86012
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        43,
+        45
+      ],
+      "location": {
+        "x": 7073.837433000001,
+        "y": 8592.7662995
+      },
+      "description": "Near-miss gap of 1.8743 units between geometry 43 (start) and geometry 45 (start)",
+      "details": {
+        "distance": 1.874329,
+        "endpoint_a": {
+          "geom_id": 43,
+          "position": "start",
+          "x": 7073.598444,
+          "y": 8593.672479
+        },
+        "endpoint_b": {
+          "geom_id": 45,
+          "position": "start",
+          "x": 7074.076422,
+          "y": 8591.86012
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        43,
+        46
+      ],
+      "location": {
+        "x": 7073.111197,
+        "y": 8593.8693165
+      },
+      "description": "Near-miss gap of 1.0510 units between geometry 43 (start) and geometry 46 (start)",
+      "details": {
+        "distance": 1.051008,
+        "endpoint_a": {
+          "geom_id": 43,
+          "position": "start",
+          "x": 7073.598444,
+          "y": 8593.672479
+        },
+        "endpoint_b": {
+          "geom_id": 46,
+          "position": "start",
+          "x": 7072.62395,
+          "y": 8594.066154
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        43,
+        48
+      ],
+      "location": {
+        "x": 7073.837433000001,
+        "y": 8592.7662995
+      },
+      "description": "Near-miss gap of 1.8743 units between geometry 43 (start) and geometry 48 (end)",
+      "details": {
+        "distance": 1.874329,
+        "endpoint_a": {
+          "geom_id": 43,
+          "position": "start",
+          "x": 7073.598444,
+          "y": 8593.672479
+        },
+        "endpoint_b": {
+          "geom_id": 48,
+          "position": "end",
+          "x": 7074.076422,
+          "y": 8591.86012
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        43,
+        49
+      ],
+      "location": {
+        "x": 7073.111197,
+        "y": 8593.8693165
+      },
+      "description": "Near-miss gap of 1.0510 units between geometry 43 (start) and geometry 49 (start)",
+      "details": {
+        "distance": 1.051008,
+        "endpoint_a": {
+          "geom_id": 43,
+          "position": "start",
+          "x": 7073.598444,
+          "y": 8593.672479
+        },
+        "endpoint_b": {
+          "geom_id": 49,
+          "position": "start",
+          "x": 7072.62395,
+          "y": 8594.066154
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        43,
+        49
+      ],
+      "location": {
+        "x": 7073.837433000001,
+        "y": 8592.7662995
+      },
+      "description": "Near-miss gap of 1.8743 units between geometry 43 (start) and geometry 49 (end)",
+      "details": {
+        "distance": 1.874329,
+        "endpoint_a": {
+          "geom_id": 43,
+          "position": "start",
+          "x": 7073.598444,
+          "y": 8593.672479
+        },
+        "endpoint_b": {
+          "geom_id": 49,
+          "position": "end",
+          "x": 7074.076422,
+          "y": 8591.86012
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        43,
+        46
+      ],
+      "location": {
+        "x": 7072.050274,
+        "y": 8594.460765
+      },
+      "description": "Near-miss gap of 1.3926 units between geometry 43 (end) and geometry 46 (start)",
+      "details": {
+        "distance": 1.392583,
+        "endpoint_a": {
+          "geom_id": 43,
+          "position": "end",
+          "x": 7071.476598,
+          "y": 8594.855376
+        },
+        "endpoint_b": {
+          "geom_id": 46,
+          "position": "start",
+          "x": 7072.62395,
+          "y": 8594.066154
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        43,
+        49
+      ],
+      "location": {
+        "x": 7072.050274,
+        "y": 8594.460765
+      },
+      "description": "Near-miss gap of 1.3926 units between geometry 43 (end) and geometry 49 (start)",
+      "details": {
+        "distance": 1.392583,
+        "endpoint_a": {
+          "geom_id": 43,
+          "position": "end",
+          "x": 7071.476598,
+          "y": 8594.855376
+        },
+        "endpoint_b": {
+          "geom_id": 49,
+          "position": "start",
+          "x": 7072.62395,
+          "y": 8594.066154
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        45,
+        47
+      ],
+      "location": {
+        "x": 7073.801603,
+        "y": 8591.617701
+      },
+      "description": "Near-miss gap of 0.7329 units between geometry 45 (start) and geometry 47 (start)",
+      "details": {
+        "distance": 0.732919,
+        "endpoint_a": {
+          "geom_id": 45,
+          "position": "start",
+          "x": 7074.076422,
+          "y": 8591.86012
+        },
+        "endpoint_b": {
+          "geom_id": 47,
+          "position": "start",
+          "x": 7073.526784,
+          "y": 8591.375282
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        45,
+        47
+      ],
+      "location": {
+        "x": 7074.087052,
+        "y": 8591.1841985
+      },
+      "description": "Near-miss gap of 1.3520 units between geometry 45 (start) and geometry 47 (end)",
+      "details": {
+        "distance": 1.35201,
+        "endpoint_a": {
+          "geom_id": 45,
+          "position": "start",
+          "x": 7074.076422,
+          "y": 8591.86012
+        },
+        "endpoint_b": {
+          "geom_id": 47,
+          "position": "end",
+          "x": 7074.097682,
+          "y": 8590.508277
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        45,
+        51
+      ],
+      "location": {
+        "x": 7073.8607055,
+        "y": 8591.527956
+      },
+      "description": "Near-miss gap of 0.7921 units between geometry 45 (start) and geometry 51 (start)",
+      "details": {
+        "distance": 0.792128,
+        "endpoint_a": {
+          "geom_id": 45,
+          "position": "start",
+          "x": 7074.076422,
+          "y": 8591.86012
+        },
+        "endpoint_b": {
+          "geom_id": 51,
+          "position": "start",
+          "x": 7073.644989,
+          "y": 8591.195792
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        45,
+        47
+      ],
+      "location": {
+        "x": 7073.812233,
+        "y": 8590.9417795
+      },
+      "description": "Near-miss gap of 1.0381 units between geometry 45 (end) and geometry 47 (end)",
+      "details": {
+        "distance": 1.038086,
+        "endpoint_a": {
+          "geom_id": 45,
+          "position": "end",
+          "x": 7073.526784,
+          "y": 8591.375282
+        },
+        "endpoint_b": {
+          "geom_id": 47,
+          "position": "end",
+          "x": 7074.097682,
+          "y": 8590.508277
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        45,
+        48
+      ],
+      "location": {
+        "x": 7073.801603,
+        "y": 8591.617701
+      },
+      "description": "Near-miss gap of 0.7329 units between geometry 45 (end) and geometry 48 (end)",
+      "details": {
+        "distance": 0.732919,
+        "endpoint_a": {
+          "geom_id": 45,
+          "position": "end",
+          "x": 7073.526784,
+          "y": 8591.375282
+        },
+        "endpoint_b": {
+          "geom_id": 48,
+          "position": "end",
+          "x": 7074.076422,
+          "y": 8591.86012
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        45,
+        49
+      ],
+      "location": {
+        "x": 7073.801603,
+        "y": 8591.617701
+      },
+      "description": "Near-miss gap of 0.7329 units between geometry 45 (end) and geometry 49 (end)",
+      "details": {
+        "distance": 0.732919,
+        "endpoint_a": {
+          "geom_id": 45,
+          "position": "end",
+          "x": 7073.526784,
+          "y": 8591.375282
+        },
+        "endpoint_b": {
+          "geom_id": 49,
+          "position": "end",
+          "x": 7074.076422,
+          "y": 8591.86012
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        45,
+        51
+      ],
+      "location": {
+        "x": 7073.5858865,
+        "y": 8591.285537
+      },
+      "description": "Near-miss gap of 0.2149 units between geometry 45 (end) and geometry 51 (start)",
+      "details": {
+        "distance": 0.214916,
+        "endpoint_a": {
+          "geom_id": 45,
+          "position": "end",
+          "x": 7073.526784,
+          "y": 8591.375282
+        },
+        "endpoint_b": {
+          "geom_id": 51,
+          "position": "start",
+          "x": 7073.644989,
+          "y": 8591.195792
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        47,
+        48
+      ],
+      "location": {
+        "x": 7073.801603,
+        "y": 8591.617701
+      },
+      "description": "Near-miss gap of 0.7329 units between geometry 47 (start) and geometry 48 (end)",
+      "details": {
+        "distance": 0.732919,
+        "endpoint_a": {
+          "geom_id": 47,
+          "position": "start",
+          "x": 7073.526784,
+          "y": 8591.375282
+        },
+        "endpoint_b": {
+          "geom_id": 48,
+          "position": "end",
+          "x": 7074.076422,
+          "y": 8591.86012
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        47,
+        49
+      ],
+      "location": {
+        "x": 7073.801603,
+        "y": 8591.617701
+      },
+      "description": "Near-miss gap of 0.7329 units between geometry 47 (start) and geometry 49 (end)",
+      "details": {
+        "distance": 0.732919,
+        "endpoint_a": {
+          "geom_id": 47,
+          "position": "start",
+          "x": 7073.526784,
+          "y": 8591.375282
+        },
+        "endpoint_b": {
+          "geom_id": 49,
+          "position": "end",
+          "x": 7074.076422,
+          "y": 8591.86012
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        47,
+        51
+      ],
+      "location": {
+        "x": 7073.5858865,
+        "y": 8591.285537
+      },
+      "description": "Near-miss gap of 0.2149 units between geometry 47 (start) and geometry 51 (start)",
+      "details": {
+        "distance": 0.214916,
+        "endpoint_a": {
+          "geom_id": 47,
+          "position": "start",
+          "x": 7073.526784,
+          "y": 8591.375282
+        },
+        "endpoint_b": {
+          "geom_id": 51,
+          "position": "start",
+          "x": 7073.644989,
+          "y": 8591.195792
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        47,
+        48
+      ],
+      "location": {
+        "x": 7074.087052,
+        "y": 8591.1841985
+      },
+      "description": "Near-miss gap of 1.3520 units between geometry 47 (end) and geometry 48 (end)",
+      "details": {
+        "distance": 1.35201,
+        "endpoint_a": {
+          "geom_id": 47,
+          "position": "end",
+          "x": 7074.097682,
+          "y": 8590.508277
+        },
+        "endpoint_b": {
+          "geom_id": 48,
+          "position": "end",
+          "x": 7074.076422,
+          "y": 8591.86012
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        47,
+        49
+      ],
+      "location": {
+        "x": 7074.087052,
+        "y": 8591.1841985
+      },
+      "description": "Near-miss gap of 1.3520 units between geometry 47 (end) and geometry 49 (end)",
+      "details": {
+        "distance": 1.35201,
+        "endpoint_a": {
+          "geom_id": 47,
+          "position": "end",
+          "x": 7074.097682,
+          "y": 8590.508277
+        },
+        "endpoint_b": {
+          "geom_id": 49,
+          "position": "end",
+          "x": 7074.076422,
+          "y": 8591.86012
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        47,
+        51
+      ],
+      "location": {
+        "x": 7073.8713355,
+        "y": 8590.8520345
+      },
+      "description": "Near-miss gap of 0.8232 units between geometry 47 (end) and geometry 51 (start)",
+      "details": {
+        "distance": 0.823169,
+        "endpoint_a": {
+          "geom_id": 47,
+          "position": "end",
+          "x": 7074.097682,
+          "y": 8590.508277
+        },
+        "endpoint_b": {
+          "geom_id": 51,
+          "position": "start",
+          "x": 7073.644989,
+          "y": 8591.195792
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        48,
+        51
+      ],
+      "location": {
+        "x": 7073.8607055,
+        "y": 8591.527956
+      },
+      "description": "Near-miss gap of 0.7921 units between geometry 48 (end) and geometry 51 (start)",
+      "details": {
+        "distance": 0.792128,
+        "endpoint_a": {
+          "geom_id": 48,
+          "position": "end",
+          "x": 7074.076422,
+          "y": 8591.86012
+        },
+        "endpoint_b": {
+          "geom_id": 51,
+          "position": "start",
+          "x": 7073.644989,
+          "y": 8591.195792
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        49,
+        51
+      ],
+      "location": {
+        "x": 7073.8607055,
+        "y": 8591.527956
+      },
+      "description": "Near-miss gap of 0.7921 units between geometry 49 (end) and geometry 51 (start)",
+      "details": {
+        "distance": 0.792128,
+        "endpoint_a": {
+          "geom_id": 49,
+          "position": "end",
+          "x": 7074.076422,
+          "y": 8591.86012
+        },
+        "endpoint_b": {
+          "geom_id": 51,
+          "position": "start",
+          "x": 7073.644989,
+          "y": 8591.195792
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        50,
+        52
+      ],
+      "location": {
+        "x": 7076.242148,
+        "y": 8585.960712
+      },
+      "description": "Near-miss gap of 1.0139 units between geometry 50 (start) and geometry 52 (start)",
+      "details": {
+        "distance": 1.013888,
+        "endpoint_a": {
+          "geom_id": 50,
+          "position": "start",
+          "x": 7076.039187,
+          "y": 8586.425254
+        },
+        "endpoint_b": {
+          "geom_id": 52,
+          "position": "start",
+          "x": 7076.445109,
+          "y": 8585.49617
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        50,
+        51
+      ],
+      "location": {
+        "x": 7076.242148,
+        "y": 8585.960712
+      },
+      "description": "Near-miss gap of 1.0139 units between geometry 50 (end) and geometry 51 (end)",
+      "details": {
+        "distance": 1.013888,
+        "endpoint_a": {
+          "geom_id": 50,
+          "position": "end",
+          "x": 7076.445109,
+          "y": 8585.49617
+        },
+        "endpoint_b": {
+          "geom_id": 51,
+          "position": "end",
+          "x": 7076.039187,
+          "y": 8586.425254
+        }
+      }
+    },
+    {
+      "error_type": "gap",
+      "severity": "HIGH",
+      "geometry_ids": [
+        51,
+        52
+      ],
+      "location": {
+        "x": 7076.242148,
+        "y": 8585.960712
+      },
+      "description": "Near-miss gap of 1.0139 units between geometry 51 (end) and geometry 52 (start)",
+      "details": {
+        "distance": 1.013888,
+        "endpoint_a": {
+          "geom_id": 51,
+          "position": "end",
+          "x": 7076.039187,
+          "y": 8586.425254
+        },
+        "endpoint_b": {
+          "geom_id": 52,
+          "position": "start",
+          "x": 7076.445109,
+          "y": 8585.49617
+        }
+      }
+    },
+    {
+      "error_type": "short_segment",
+      "severity": "LOW",
+      "geometry_ids": [
+        3
+      ],
+      "location": {
+        "x": 7233.0832064999995,
+        "y": 8684.9633765
+      },
+      "description": "Geometry 3 is very short (length=0.1399, threshold=0.5)",
+      "details": {
+        "length": 0.139903,
+        "num_vertices": 2,
+        "threshold": 0.5
+      }
+    },
+    {
+      "error_type": "short_segment",
+      "severity": "LOW",
+      "geometry_ids": [
+        30
+      ],
+      "location": {
+        "x": 7104.268856500001,
+        "y": 8612.0224155
+      },
+      "description": "Geometry 30 is very short (length=0.1897, threshold=0.5)",
+      "details": {
+        "length": 0.189749,
+        "num_vertices": 2,
+        "threshold": 0.5
+      }
+    },
+    {
+      "error_type": "short_segment",
+      "severity": "LOW",
+      "geometry_ids": [
+        38
+      ],
+      "location": {
+        "x": 7106.726268,
+        "y": 8606.497748
+      },
+      "description": "Geometry 38 is very short (length=0.4980, threshold=0.5)",
+      "details": {
+        "length": 0.497972,
+        "num_vertices": 2,
+        "threshold": 0.5
+      }
+    },
+    {
+      "error_type": "dangling_node",
+      "severity": "LOW",
+      "geometry_ids": [
+        0
+      ],
+      "location": {
+        "x": 7071.421606,
+        "y": 8585.627528
+      },
+      "description": "Dangling node at (7071.42, 8585.63) with valence 1 (min required: 2)",
+      "details": {
+        "valence": 1,
+        "connections": [
+          {
+            "geom_id": 0,
+            "position": "start"
+          }
+        ]
+      }
+    },
+    {
+      "error_type": "dangling_node",
+      "severity": "LOW",
+      "geometry_ids": [
+        0
+      ],
+      "location": {
+        "x": 7269.54514,
+        "y": 8723.350488
+      },
+      "description": "Dangling node at (7269.55, 8723.35) with valence 1 (min required: 2)",
+      "details": {
+        "valence": 1,
+        "connections": [
+          {
+            "geom_id": 0,
+            "position": "end"
+          }
+        ]
+      }
+    },
+    {
+      "error_type": "dangling_node",
+      "severity": "LOW",
+      "geometry_ids": [
+        1
+      ],
+      "location": {
+        "x": 7228.943036,
+        "y": 8691.70422
+      },
+      "description": "Dangling node at (7228.94, 8691.70) with valence 1 (min required: 2)",
+      "details": {
+        "valence": 1,
+        "connections": [
+          {
+            "geom_id": 1,
+            "position": "start"
+          }
+        ]
+      }
+    },
+    {
+      "error_type": "dangling_node",
+      "severity": "LOW",
+      "geometry_ids": [
+        1
+      ],
+      "location": {
+        "x": 7230.263868,
+        "y": 8692.30182
+      },
+      "description": "Dangling node at (7230.26, 8692.30) with valence 1 (min required: 2)",
+      "details": {
+        "valence": 1,
+        "connections": [
+          {
+            "geom_id": 1,
+            "position": "end"
+          }
+        ]
+      }
+    },
+    {
+      "error_type": "dangling_node",
+      "severity": "LOW",
+      "geometry_ids": [
+        2
+      ],
+      "location": {
+        "x": 7246.566879,
+        "y": 8698.129852
+      },
+      "description": "Dangling node at (7246.57, 8698.13) with valence 1 (min required: 2)",
+      "details": {
+        "valence": 1,
+        "connections": [
+          {
+            "geom_id": 2,
+            "position": "end"
+          }
+        ]
+      }
+    },
+    {
+      "error_type": "dangling_node",
+      "severity": "LOW",
+      "geometry_ids": [
+        7
+      ],
+      "location": {
+        "x": 7255.510243,
+        "y": 8699.099074
+      },
+      "description": "Dangling node at (7255.51, 8699.10) with valence 1 (min required: 2)",
+      "details": {
+        "valence": 1,
+        "connections": [
+          {
+            "geom_id": 7,
+            "position": "start"
+          }
+        ]
+      }
+    },
+    {
+      "error_type": "dangling_node",
+      "severity": "LOW",
+      "geometry_ids": [
+        8
+      ],
+      "location": {
+        "x": 7219.235906,
+        "y": 8686.145197
+      },
+      "description": "Dangling node at (7219.24, 8686.15) with valence 1 (min required: 2)",
+      "details": {
+        "valence": 1,
+        "connections": [
+          {
+            "geom_id": 8,
+            "position": "start"
+          }
+        ]
+      }
+    },
+    {
+      "error_type": "dangling_node",
+      "severity": "LOW",
+      "geometry_ids": [
+        9
+      ],
+      "location": {
+        "x": 7197.89845,
+        "y": 8664.075326
+      },
+      "description": "Dangling node at (7197.90, 8664.08) with valence 1 (min required: 2)",
+      "details": {
+        "valence": 1,
+        "connections": [
+          {
+            "geom_id": 9,
+            "position": "end"
+          }
+        ]
+      }
+    },
+    {
+      "error_type": "dangling_node",
+      "severity": "LOW",
+      "geometry_ids": [
+        10
+      ],
+      "location": {
+        "x": 7152.455452,
+        "y": 8646.687836
+      },
+      "description": "Dangling node at (7152.46, 8646.69) with valence 1 (min required: 2)",
+      "details": {
+        "valence": 1,
+        "connections": [
+          {
+            "geom_id": 10,
+            "position": "end"
+          }
+        ]
+      }
+    },
+    {
+      "error_type": "dangling_node",
+      "severity": "LOW",
+      "geometry_ids": [
+        11
+      ],
+      "location": {
+        "x": 7179.095849,
+        "y": 8636.294381
+      },
+      "description": "Dangling node at (7179.10, 8636.29) with valence 1 (min required: 2)",
+      "details": {
+        "valence": 1,
+        "connections": [
+          {
+            "geom_id": 11,
+            "position": "end"
+          }
+        ]
+      }
+    },
+    {
+      "error_type": "dangling_node",
+      "severity": "LOW",
+      "geometry_ids": [
+        16
+      ],
+      "location": {
+        "x": 7149.314835,
+        "y": 8641.775055
+      },
+      "description": "Dangling node at (7149.31, 8641.78) with valence 1 (min required: 2)",
+      "details": {
+        "valence": 1,
+        "connections": [
+          {
+            "geom_id": 16,
+            "position": "start"
+          }
+        ]
+      }
+    },
+    {
+      "error_type": "dangling_node",
+      "severity": "LOW",
+      "geometry_ids": [
+        26
+      ],
+      "location": {
+        "x": 7097.04737,
+        "y": 8635.481575
+      },
+      "description": "Dangling node at (7097.05, 8635.48) with valence 1 (min required: 2)",
+      "details": {
+        "valence": 1,
+        "connections": [
+          {
+            "geom_id": 26,
+            "position": "end"
+          }
+        ]
+      }
+    },
+    {
+      "error_type": "dangling_node",
+      "severity": "LOW",
+      "geometry_ids": [
+        29
+      ],
+      "location": {
+        "x": 7089.693165,
+        "y": 8635.350614
+      },
+      "description": "Dangling node at (7089.69, 8635.35) with valence 1 (min required: 2)",
+      "details": {
+        "valence": 1,
+        "connections": [
+          {
+            "geom_id": 29,
+            "position": "start"
+          }
+        ]
+      }
+    },
+    {
+      "error_type": "dangling_node",
+      "severity": "LOW",
+      "geometry_ids": [
+        32
+      ],
+      "location": {
+        "x": 7097.887446,
+        "y": 8624.084598
+      },
+      "description": "Dangling node at (7097.89, 8624.08) with valence 1 (min required: 2)",
+      "details": {
+        "valence": 1,
+        "connections": [
+          {
+            "geom_id": 32,
+            "position": "start"
+          }
+        ]
+      }
+    },
+    {
+      "error_type": "dangling_node",
+      "severity": "LOW",
+      "geometry_ids": [
+        33
+      ],
+      "location": {
+        "x": 7065.330009,
+        "y": 8608.768101
+      },
+      "description": "Dangling node at (7065.33, 8608.77) with valence 1 (min required: 2)",
+      "details": {
+        "valence": 1,
+        "connections": [
+          {
+            "geom_id": 33,
+            "position": "end"
+          }
+        ]
+      }
+    },
+    {
+      "error_type": "dangling_node",
+      "severity": "LOW",
+      "geometry_ids": [
+        35
+      ],
+      "location": {
+        "x": 7065.592441,
+        "y": 8610.237921
+      },
+      "description": "Dangling node at (7065.59, 8610.24) with valence 1 (min required: 2)",
+      "details": {
+        "valence": 1,
+        "connections": [
+          {
+            "geom_id": 35,
+            "position": "end"
+          }
+        ]
+      }
+    },
+    {
+      "error_type": "dangling_node",
+      "severity": "LOW",
+      "geometry_ids": [
+        36
+      ],
+      "location": {
+        "x": 7115.152479,
+        "y": 8607.998154
+      },
+      "description": "Dangling node at (7115.15, 8608.00) with valence 1 (min required: 2)",
+      "details": {
+        "valence": 1,
+        "connections": [
+          {
+            "geom_id": 36,
+            "position": "start"
+          }
+        ]
+      }
+    },
+    {
+      "error_type": "dangling_node",
+      "severity": "LOW",
+      "geometry_ids": [
+        43
+      ],
+      "location": {
+        "x": 7071.476598,
+        "y": 8594.855376
+      },
+      "description": "Dangling node at (7071.48, 8594.86) with valence 1 (min required: 2)",
+      "details": {
+        "valence": 1,
+        "connections": [
+          {
+            "geom_id": 43,
+            "position": "end"
+          }
+        ]
+      }
+    },
+    {
+      "error_type": "dangling_node",
+      "severity": "LOW",
+      "geometry_ids": [
+        44
+      ],
+      "location": {
+        "x": 7102.205405,
+        "y": 8610.012227
+      },
+      "description": "Dangling node at (7102.21, 8610.01) with valence 1 (min required: 2)",
+      "details": {
+        "valence": 1,
+        "connections": [
+          {
+            "geom_id": 44,
+            "position": "start"
+          }
+        ]
+      }
+    },
+    {
+      "error_type": "dangling_node",
+      "severity": "LOW",
+      "geometry_ids": [
+        47
+      ],
+      "location": {
+        "x": 7074.097682,
+        "y": 8590.508277
+      },
+      "description": "Dangling node at (7074.10, 8590.51) with valence 1 (min required: 2)",
+      "details": {
+        "valence": 1,
+        "connections": [
+          {
+            "geom_id": 47,
+            "position": "end"
+          }
+        ]
+      }
+    },
+    {
+      "error_type": "dangling_node",
+      "severity": "LOW",
+      "geometry_ids": [
+        51
+      ],
+      "location": {
+        "x": 7073.644989,
+        "y": 8591.195792
+      },
+      "description": "Dangling node at (7073.64, 8591.20) with valence 1 (min required: 2)",
+      "details": {
+        "valence": 1,
+        "connections": [
+          {
+            "geom_id": 51,
+            "position": "start"
+          }
+        ]
+      }
+    },
+    {
+      "error_type": "ml_anomaly",
+      "severity": "MEDIUM",
+      "geometry_ids": [
+        0
+      ],
+      "location": {
+        "x": 7174.968438029412,
+        "y": 8651.57768329412
+      },
+      "description": "Geometry 0 flagged as anomalous by ML (score=-0.2769). Unusual features: ['length(high)', 'num_vertices(high)', 'std_segment_length(high)', 'bounding_box_area(high)']",
+      "details": {
+        "anomaly_score": -0.276922,
+        "features": {
+          "length": 244.2501,
+          "num_vertices": 34.0,
+          "sinuosity": 1.0123,
+          "mean_segment_length": 7.4015,
+          "std_segment_length": 8.9984,
+          "mean_angle_change": 1.4295,
+          "bounding_box_area": 27286.1595
+        },
+        "unusual_features": [
+          "length(high)",
+          "num_vertices(high)",
+          "std_segment_length(high)",
+          "bounding_box_area(high)"
+        ]
+      }
+    },
+    {
+      "error_type": "ml_anomaly",
+      "severity": "MEDIUM",
+      "geometry_ids": [
+        12
+      ],
+      "location": {
+        "x": 7207.296072538463,
+        "y": 8662.912698153845
+      },
+      "description": "Geometry 12 flagged as anomalous by ML (score=-0.0730). Unusual features: ['length(high)', 'num_vertices(high)']",
+      "details": {
+        "anomaly_score": -0.072974,
+        "features": {
+          "length": 72.1557,
+          "num_vertices": 13.0,
+          "sinuosity": 1.0011,
+          "mean_segment_length": 6.013,
+          "std_segment_length": 3.019,
+          "mean_angle_change": 0.8239,
+          "bounding_box_area": 2260.0594
+        },
+        "unusual_features": [
+          "length(high)",
+          "num_vertices(high)"
+        ]
+      }
+    },
+    {
+      "error_type": "ml_anomaly",
+      "severity": "MEDIUM",
+      "geometry_ids": [
+        16
+      ],
+      "location": {
+        "x": 7150.211754666667,
+        "y": 8643.462104
+      },
+      "description": "Geometry 16 flagged as anomalous by ML (score=-0.1040). Unusual features: ['sinuosity(high)', 'mean_angle_change(high)']",
+      "details": {
+        "anomaly_score": -0.104038,
+        "features": {
+          "length": 4.9498,
+          "num_vertices": 3.0,
+          "sinuosity": 1.2156,
+          "mean_segment_length": 2.4749,
+          "std_segment_length": 0.4466,
+          "mean_angle_change": 70.6256,
+          "bounding_box_area": 6.6969
+        },
+        "unusual_features": [
+          "sinuosity(high)",
+          "mean_angle_change(high)"
+        ]
+      }
+    },
+    {
+      "error_type": "ml_anomaly",
+      "severity": "MEDIUM",
+      "geometry_ids": [
+        26
+      ],
+      "location": {
+        "x": 7095.560343249999,
+        "y": 8630.982921375
+      },
+      "description": "Geometry 26 flagged as anomalous by ML (score=-0.0529). Unusual features: ['sinuosity(high)']",
+      "details": {
+        "anomaly_score": -0.052874,
+        "features": {
+          "length": 12.5005,
+          "num_vertices": 8.0,
+          "sinuosity": 1.2163,
+          "mean_segment_length": 1.7858,
+          "std_segment_length": 1.5991,
+          "mean_angle_change": 14.0192,
+          "bounding_box_area": 34.4581
+        },
+        "unusual_features": [
+          "sinuosity(high)"
+        ]
+      }
+    },
+    {
+      "error_type": "ml_anomaly",
+      "severity": "MEDIUM",
+      "geometry_ids": [
+        32
+      ],
+      "location": {
+        "x": 7082.467937333334,
+        "y": 8618.444711666665
+      },
+      "description": "Geometry 32 flagged as anomalous by ML (score=-0.0343). Unusual features: ['mean_segment_length(high)']",
+      "details": {
+        "anomaly_score": -0.034251,
+        "features": {
+          "length": 34.6143,
+          "num_vertices": 3.0,
+          "sinuosity": 1.0034,
+          "mean_segment_length": 17.3072,
+          "std_segment_length": 2.5022,
+          "mean_angle_change": 9.5163,
+          "bounding_box_area": 409.234
+        },
+        "unusual_features": [
+          "mean_segment_length(high)"
+        ]
+      }
+    },
+    {
+      "error_type": "ml_anomaly",
+      "severity": "MEDIUM",
+      "geometry_ids": [
+        34
+      ],
+      "location": {
+        "x": 7080.0165468,
+        "y": 8616.168805199999
+      },
+      "description": "Geometry 34 flagged as anomalous by ML (score=-0.0148). Unusual features: ['std_segment_length(high)']",
+      "details": {
+        "anomaly_score": -0.014762,
+        "features": {
+          "length": 36.3068,
+          "num_vertices": 5.0,
+          "sinuosity": 1.0059,
+          "mean_segment_length": 9.0767,
+          "std_segment_length": 8.281,
+          "mean_angle_change": 13.153,
+          "bounding_box_area": 452.1025
+        },
+        "unusual_features": [
+          "std_segment_length(high)"
+        ]
+      }
+    },
+    {
+      "error_type": "ml_anomaly",
+      "severity": "MEDIUM",
+      "geometry_ids": [
+        36
+      ],
+      "location": {
+        "x": 7132.949466636364,
+        "y": 8617.077575909092
+      },
+      "description": "Geometry 36 flagged as anomalous by ML (score=-0.0107). Unusual features: ['combined_pattern']",
+      "details": {
+        "anomaly_score": -0.010679,
+        "features": {
+          "length": 49.542,
+          "num_vertices": 11.0,
+          "sinuosity": 1.0284,
+          "mean_segment_length": 4.9542,
+          "std_segment_length": 5.033,
+          "mean_angle_change": 7.397,
+          "bounding_box_area": 848.3628
+        },
+        "unusual_features": [
+          "combined_pattern"
+        ]
+      }
+    },
+    {
+      "error_type": "ml_anomaly",
+      "severity": "MEDIUM",
+      "geometry_ids": [
+        47
+      ],
+      "location": {
+        "x": 7073.921971666667,
+        "y": 8590.877385666667
+      },
+      "description": "Geometry 47 flagged as anomalous by ML (score=-0.0208). Unusual features: ['sinuosity(high)', 'mean_angle_change(high)']",
+      "details": {
+        "anomaly_score": -0.020786,
+        "features": {
+          "length": 1.1221,
+          "num_vertices": 3.0,
+          "sinuosity": 1.0809,
+          "mean_segment_length": 0.561,
+          "std_segment_length": 0.3168,
+          "mean_angle_change": 54.7668,
+          "bounding_box_area": 0.5329
+        },
+        "unusual_features": [
+          "sinuosity(high)",
+          "mean_angle_change(high)"
+        ]
+      }
+    }
+  ],
+  "feature_statistics": {
+    "length": {
+      "mean": 18.0031,
+      "std": 34.9485,
+      "min": 0.1399,
+      "max": 244.2501,
+      "median": 6.136
+    },
+    "num_vertices": {
+      "mean": 4.9074,
+      "std": 5.0379,
+      "min": 2.0,
+      "max": 34.0,
+      "median": 3.0
+    },
+    "sinuosity": {
+      "mean": 1.0131,
+      "std": 0.0417,
+      "min": 1.0,
+      "max": 1.2163,
+      "median": 1.0003
+    },
+    "mean_segment_length": {
+      "mean": 3.8328,
+      "std": 3.5104,
+      "min": 0.1399,
+      "max": 17.3072,
+      "median": 2.7617
+    },
+    "std_segment_length": {
+      "mean": 1.6646,
+      "std": 2.463,
+      "min": 0.0,
+      "max": 8.9984,
+      "median": 0.452
+    },
+    "mean_angle_change": {
+      "mean": 6.2999,
+      "std": 12.8364,
+      "min": 0.0,
+      "max": 70.6256,
+      "median": 1.5897
+    },
+    "bounding_box_area": {
+      "mean": 680.6139,
+      "std": 3674.4004,
+      "min": 0.0078,
+      "max": 27286.1595,
+      "median": 12.1823
+    }
+  }
+}

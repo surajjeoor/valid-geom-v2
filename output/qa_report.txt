@@ -1,0 +1,806 @@
+========================================================================
+   GEOMETRY QA VALIDATION REPORT
+========================================================================
+Generated: 2026-02-07T03:03:29.163242
+
+--- DATASET SUMMARY ---
+  Total geometries : 54
+  Total vertices   : 265
+  Total length     : 972.17 units
+  Avg length       : 18.00 units
+  Avg vertices     : 4.9
+
+--- VALIDATION RESULT: ❌ ISSUES FOUND ---
+  Total findings: 155
+
+  Findings by type:
+    dangling_node             : 21
+    gap                       : 123
+    ml_anomaly                : 8
+    short_segment             : 3
+
+  Findings by severity:
+    HIGH       : 123
+    LOW        : 24
+    MEDIUM     : 8
+
+--- DETAILED FINDINGS ---
+
+  [1] [HIGH] gap
+      Location: (7229.54, 8691.31)
+      Geometries: [1, 2]
+      Near-miss gap of 1.4284 units between geometry 1 (start) and geometry 2 (start)
+
+  [2] [HIGH] gap
+      Location: (7229.54, 8691.31)
+      Geometries: [1, 6]
+      Near-miss gap of 1.4284 units between geometry 1 (start) and geometry 6 (start)
+
+  [3] [HIGH] gap
+      Location: (7229.54, 8691.31)
+      Geometries: [1, 8]
+      Near-miss gap of 1.4284 units between geometry 1 (start) and geometry 8 (end)
+
+  [4] [HIGH] gap
+      Location: (7230.20, 8691.61)
+      Geometries: [1, 2]
+      Near-miss gap of 1.3986 units between geometry 1 (end) and geometry 2 (start)
+
+  [5] [HIGH] gap
+      Location: (7230.20, 8691.61)
+      Geometries: [1, 6]
+      Near-miss gap of 1.3986 units between geometry 1 (end) and geometry 6 (start)
+
+  [6] [HIGH] gap
+      Location: (7230.20, 8691.61)
+      Geometries: [1, 8]
+      Near-miss gap of 1.3986 units between geometry 1 (end) and geometry 8 (end)
+
+  [7] [HIGH] gap
+      Location: (7233.08, 8684.96)
+      Geometries: [3, 5]
+      Near-miss gap of 0.1399 units between geometry 3 (start) and geometry 5 (start)
+
+  [8] [HIGH] gap
+      Location: (7233.08, 8684.96)
+      Geometries: [3, 6]
+      Near-miss gap of 0.1399 units between geometry 3 (end) and geometry 6 (end)
+
+  [9] [HIGH] gap
+      Location: (7235.65, 8680.75)
+      Geometries: [4, 7]
+      Near-miss gap of 1.0230 units between geometry 4 (start) and geometry 7 (end)
+
+  [10] [HIGH] gap
+      Location: (7235.65, 8680.75)
+      Geometries: [4, 12]
+      Near-miss gap of 1.0230 units between geometry 4 (start) and geometry 12 (start)
+
+  [11] [HIGH] gap
+      Location: (7235.65, 8680.75)
+      Geometries: [4, 5]
+      Near-miss gap of 1.0230 units between geometry 4 (end) and geometry 5 (end)
+
+  [12] [HIGH] gap
+      Location: (7233.08, 8684.96)
+      Geometries: [5, 6]
+      Near-miss gap of 0.1399 units between geometry 5 (start) and geometry 6 (end)
+
+  [13] [HIGH] gap
+      Location: (7235.65, 8680.75)
+      Geometries: [5, 7]
+      Near-miss gap of 1.0230 units between geometry 5 (end) and geometry 7 (end)
+
+  [14] [HIGH] gap
+      Location: (7235.65, 8680.75)
+      Geometries: [5, 12]
+      Near-miss gap of 1.0230 units between geometry 5 (end) and geometry 12 (start)
+
+  [15] [HIGH] gap
+      Location: (7178.85, 8635.62)
+      Geometries: [11, 13]
+      Near-miss gap of 1.3221 units between geometry 11 (start) and geometry 13 (end)
+
+  [16] [HIGH] gap
+      Location: (7178.85, 8635.62)
+      Geometries: [11, 23]
+      Near-miss gap of 1.3221 units between geometry 11 (start) and geometry 23 (end)
+
+  [17] [HIGH] gap
+      Location: (7179.16, 8635.68)
+      Geometries: [11, 13]
+      Near-miss gap of 1.2351 units between geometry 11 (end) and geometry 13 (end)
+
+  [18] [HIGH] gap
+      Location: (7178.79, 8636.23)
+      Geometries: [11, 18]
+      Near-miss gap of 0.6199 units between geometry 11 (end) and geometry 18 (end)
+
+  [19] [HIGH] gap
+      Location: (7179.16, 8635.68)
+      Geometries: [11, 23]
+      Near-miss gap of 1.2351 units between geometry 11 (end) and geometry 23 (end)
+
+  [20] [HIGH] gap
+      Location: (7178.85, 8635.62)
+      Geometries: [13, 18]
+      Near-miss gap of 1.3221 units between geometry 13 (end) and geometry 18 (end)
+
+  [21] [HIGH] gap
+      Location: (7153.05, 8639.28)
+      Geometries: [14, 20]
+      Near-miss gap of 0.6677 units between geometry 14 (start) and geometry 20 (end)
+
+  [22] [HIGH] gap
+      Location: (7153.05, 8639.28)
+      Geometries: [14, 15]
+      Near-miss gap of 0.6677 units between geometry 14 (end) and geometry 15 (start)
+
+  [23] [HIGH] gap
+      Location: (7153.05, 8639.28)
+      Geometries: [14, 24]
+      Near-miss gap of 0.6677 units between geometry 14 (end) and geometry 24 (start)
+
+  [24] [HIGH] gap
+      Location: (7153.05, 8639.28)
+      Geometries: [15, 20]
+      Near-miss gap of 0.6677 units between geometry 15 (start) and geometry 20 (end)
+
+  [25] [HIGH] gap
+      Location: (7159.98, 8627.58)
+      Geometries: [17, 18]
+      Near-miss gap of 1.4997 units between geometry 17 (start) and geometry 18 (start)
+
+  [26] [HIGH] gap
+      Location: (7159.93, 8626.91)
+      Geometries: [17, 19]
+      Near-miss gap of 1.3410 units between geometry 17 (start) and geometry 19 (start)
+
+  [27] [HIGH] gap
+      Location: (7159.93, 8626.91)
+      Geometries: [17, 23]
+      Near-miss gap of 1.3410 units between geometry 17 (start) and geometry 23 (start)
+
+  [28] [HIGH] gap
+      Location: (7160.58, 8627.29)
+      Geometries: [17, 19]
+      Near-miss gap of 1.3570 units between geometry 17 (end) and geometry 19 (start)
+
+  [29] [HIGH] gap
+      Location: (7160.58, 8627.29)
+      Geometries: [17, 23]
+      Near-miss gap of 1.3570 units between geometry 17 (end) and geometry 23 (start)
+
+  [30] [HIGH] gap
+      Location: (7159.98, 8627.58)
+      Geometries: [17, 36]
+      Near-miss gap of 1.4997 units between geometry 17 (end) and geometry 36 (end)
+
+  [31] [HIGH] gap
+      Location: (7160.58, 8627.29)
+      Geometries: [18, 19]
+      Near-miss gap of 1.3570 units between geometry 18 (start) and geometry 19 (start)
+
+  [32] [HIGH] gap
+      Location: (7160.58, 8627.29)
+      Geometries: [18, 23]
+      Near-miss gap of 1.3570 units between geometry 18 (start) and geometry 23 (start)
+
+  [33] [HIGH] gap
+      Location: (7159.98, 8627.58)
+      Geometries: [18, 36]
+      Near-miss gap of 1.4997 units between geometry 18 (start) and geometry 36 (end)
+
+  [34] [HIGH] gap
+      Location: (7178.85, 8635.62)
+      Geometries: [18, 23]
+      Near-miss gap of 1.3221 units between geometry 18 (end) and geometry 23 (end)
+
+  [35] [HIGH] gap
+      Location: (7159.93, 8626.91)
+      Geometries: [19, 36]
+      Near-miss gap of 1.3410 units between geometry 19 (start) and geometry 36 (end)
+
+  [36] [HIGH] gap
+      Location: (7155.60, 8634.22)
+      Geometries: [19, 20]
+      Near-miss gap of 0.5725 units between geometry 19 (end) and geometry 20 (start)
+
+  [37] [HIGH] gap
+      Location: (7155.60, 8634.22)
+      Geometries: [19, 22]
+      Near-miss gap of 0.5725 units between geometry 19 (end) and geometry 22 (start)
+
+  [38] [HIGH] gap
+      Location: (7155.60, 8634.22)
+      Geometries: [20, 21]
+      Near-miss gap of 0.5725 units between geometry 20 (start) and geometry 21 (start)
+
+  [39] [HIGH] gap
+      Location: (7155.60, 8634.22)
+      Geometries: [20, 22]
+      Near-miss gap of 0.5725 units between geometry 20 (start) and geometry 22 (end)
+
+  [40] [HIGH] gap
+      Location: (7155.60, 8634.22)
+      Geometries: [20, 37]
+      Near-miss gap of 0.5725 units between geometry 20 (start) and geometry 37 (start)
+
+  [41] [HIGH] gap
+      Location: (7153.05, 8639.28)
+      Geometries: [20, 24]
+      Near-miss gap of 0.6677 units between geometry 20 (end) and geometry 24 (start)
+
+  [42] [HIGH] gap
+      Location: (7155.60, 8634.22)
+      Geometries: [21, 22]
+      Near-miss gap of 0.5725 units between geometry 21 (start) and geometry 22 (start)
+
+  [43] [HIGH] gap
+      Location: (7155.60, 8634.22)
+      Geometries: [22, 37]
+      Near-miss gap of 0.5725 units between geometry 22 (start) and geometry 37 (start)
+
+  [44] [HIGH] gap
+      Location: (7159.93, 8626.91)
+      Geometries: [23, 36]
+      Near-miss gap of 1.3410 units between geometry 23 (start) and geometry 36 (end)
+
+  [45] [HIGH] gap
+      Location: (7098.04, 8624.62)
+      Geometries: [25, 26]
+      Near-miss gap of 1.7704 units between geometry 25 (end) and geometry 26 (start)
+
+  [46] [HIGH] gap
+      Location: (7099.01, 8623.62)
+      Geometries: [25, 27]
+      Near-miss gap of 1.0200 units between geometry 25 (end) and geometry 27 (end)
+
+  [47] [HIGH] gap
+      Location: (7098.04, 8624.62)
+      Geometries: [25, 28]
+      Near-miss gap of 1.7704 units between geometry 25 (end) and geometry 28 (start)
+
+  [48] [HIGH] gap
+      Location: (7098.04, 8624.62)
+      Geometries: [25, 29]
+      Near-miss gap of 1.7704 units between geometry 25 (end) and geometry 29 (end)
+
+  [49] [HIGH] gap
+      Location: (7099.01, 8623.62)
+      Geometries: [25, 31]
+      Near-miss gap of 1.0200 units between geometry 25 (end) and geometry 31 (start)
+
+  [50] [HIGH] gap
+      Location: (7098.29, 8624.05)
+      Geometries: [25, 32]
+      Near-miss gap of 0.8172 units between geometry 25 (end) and geometry 32 (start)
+
+  [51] [HIGH] gap
+      Location: (7099.01, 8623.62)
+      Geometries: [25, 34]
+      Near-miss gap of 1.0200 units between geometry 25 (end) and geometry 34 (end)
+
+  [52] [HIGH] gap
+      Location: (7098.04, 8624.62)
+      Geometries: [26, 27]
+      Near-miss gap of 1.7704 units between geometry 26 (start) and geometry 27 (start)
+
+  [53] [HIGH] gap
+      Location: (7098.04, 8624.62)
+      Geometries: [26, 28]
+      Near-miss gap of 1.7704 units between geometry 26 (start) and geometry 28 (end)
+
+  [54] [HIGH] gap
+      Location: (7097.64, 8624.65)
+      Geometries: [26, 32]
+      Near-miss gap of 1.2314 units between geometry 26 (start) and geometry 32 (start)
+
+  [55] [HIGH] gap
+      Location: (7098.04, 8624.62)
+      Geometries: [27, 28]
+      Near-miss gap of 1.7704 units between geometry 27 (start) and geometry 28 (start)
+
+  [56] [HIGH] gap
+      Location: (7098.04, 8624.62)
+      Geometries: [27, 29]
+      Near-miss gap of 1.7704 units between geometry 27 (start) and geometry 29 (end)
+
+  [57] [HIGH] gap
+      Location: (7099.01, 8623.62)
+      Geometries: [27, 31]
+      Near-miss gap of 1.0200 units between geometry 27 (start) and geometry 31 (start)
+
+  [58] [HIGH] gap
+      Location: (7098.29, 8624.05)
+      Geometries: [27, 32]
+      Near-miss gap of 0.8172 units between geometry 27 (start) and geometry 32 (start)
+
+  [59] [HIGH] gap
+      Location: (7099.01, 8623.62)
+      Geometries: [27, 34]
+      Near-miss gap of 1.0200 units between geometry 27 (start) and geometry 34 (end)
+
+  [60] [HIGH] gap
+      Location: (7099.01, 8623.62)
+      Geometries: [27, 28]
+      Near-miss gap of 1.0200 units between geometry 27 (end) and geometry 28 (end)
+
+  [61] [HIGH] gap
+      Location: (7098.60, 8623.65)
+      Geometries: [27, 32]
+      Near-miss gap of 1.6763 units between geometry 27 (end) and geometry 32 (start)
+
+  [62] [HIGH] gap
+      Location: (7097.64, 8624.65)
+      Geometries: [28, 32]
+      Near-miss gap of 1.2314 units between geometry 28 (start) and geometry 32 (start)
+
+  [63] [HIGH] gap
+      Location: (7098.04, 8624.62)
+      Geometries: [28, 29]
+      Near-miss gap of 1.7704 units between geometry 28 (end) and geometry 29 (end)
+
+  [64] [HIGH] gap
+      Location: (7099.01, 8623.62)
+      Geometries: [28, 31]
+      Near-miss gap of 1.0200 units between geometry 28 (end) and geometry 31 (start)
+
+  [65] [HIGH] gap
+      Location: (7098.29, 8624.05)
+      Geometries: [28, 32]
+      Near-miss gap of 0.8172 units between geometry 28 (end) and geometry 32 (start)
+
+  [66] [HIGH] gap
+      Location: (7099.01, 8623.62)
+      Geometries: [28, 34]
+      Near-miss gap of 1.0200 units between geometry 28 (end) and geometry 34 (end)
+
+  [67] [HIGH] gap
+      Location: (7097.64, 8624.65)
+      Geometries: [29, 32]
+      Near-miss gap of 1.2314 units between geometry 29 (end) and geometry 32 (start)
+
+  [68] [HIGH] gap
+      Location: (7104.27, 8612.02)
+      Geometries: [30, 39]
+      Near-miss gap of 0.1897 units between geometry 30 (start) and geometry 39 (end)
+
+  [69] [HIGH] gap
+      Location: (7104.27, 8612.02)
+      Geometries: [30, 31]
+      Near-miss gap of 0.1897 units between geometry 30 (end) and geometry 31 (end)
+
+  [70] [HIGH] gap
+      Location: (7104.27, 8612.02)
+      Geometries: [30, 48]
+      Near-miss gap of 0.1897 units between geometry 30 (end) and geometry 48 (start)
+
+  [71] [HIGH] gap
+      Location: (7098.60, 8623.65)
+      Geometries: [31, 32]
+      Near-miss gap of 1.6763 units between geometry 31 (start) and geometry 32 (start)
+
+  [72] [HIGH] gap
+      Location: (7104.27, 8612.02)
+      Geometries: [31, 39]
+      Near-miss gap of 0.1897 units between geometry 31 (end) and geometry 39 (end)
+
+  [73] [HIGH] gap
+      Location: (7098.60, 8623.65)
+      Geometries: [32, 34]
+      Near-miss gap of 1.6763 units between geometry 32 (start) and geometry 34 (end)
+
+  [74] [HIGH] gap
+      Location: (7065.84, 8610.51)
+      Geometries: [32, 34]
+      Near-miss gap of 1.6112 units between geometry 32 (end) and geometry 34 (start)
+
+  [75] [HIGH] gap
+      Location: (7065.84, 8610.51)
+      Geometries: [32, 35]
+      Near-miss gap of 1.6112 units between geometry 32 (end) and geometry 35 (start)
+
+  [76] [HIGH] gap
+      Location: (7065.72, 8610.78)
+      Geometries: [32, 35]
+      Near-miss gap of 1.1051 units between geometry 32 (end) and geometry 35 (end)
+
+  [77] [HIGH] gap
+      Location: (7065.84, 8610.51)
+      Geometries: [32, 46]
+      Near-miss gap of 1.6112 units between geometry 32 (end) and geometry 46 (end)
+
+  [78] [HIGH] gap
+      Location: (7065.84, 8610.51)
+      Geometries: [33, 34]
+      Near-miss gap of 1.6112 units between geometry 33 (start) and geometry 34 (start)
+
+  [79] [HIGH] gap
+      Location: (7065.84, 8610.51)
+      Geometries: [33, 35]
+      Near-miss gap of 1.6112 units between geometry 33 (start) and geometry 35 (start)
+
+  [80] [HIGH] gap
+      Location: (7065.72, 8610.78)
+      Geometries: [33, 35]
+      Near-miss gap of 1.1051 units between geometry 33 (start) and geometry 35 (end)
+
+  [81] [HIGH] gap
+      Location: (7065.84, 8610.51)
+      Geometries: [33, 46]
+      Near-miss gap of 1.6112 units between geometry 33 (start) and geometry 46 (end)
+
+  [82] [HIGH] gap
+      Location: (7065.59, 8609.24)
+      Geometries: [33, 34]
+      Near-miss gap of 1.0699 units between geometry 33 (end) and geometry 34 (start)
+
+  [83] [HIGH] gap
+      Location: (7065.59, 8609.24)
+      Geometries: [33, 35]
+      Near-miss gap of 1.0699 units between geometry 33 (end) and geometry 35 (start)
+
+  [84] [HIGH] gap
+      Location: (7065.46, 8609.50)
+      Geometries: [33, 35]
+      Near-miss gap of 1.4931 units between geometry 33 (end) and geometry 35 (end)
+
+  [85] [HIGH] gap
+      Location: (7065.59, 8609.24)
+      Geometries: [33, 46]
+      Near-miss gap of 1.0699 units between geometry 33 (end) and geometry 46 (end)
+
+  [86] [HIGH] gap
+      Location: (7065.72, 8609.97)
+      Geometries: [34, 35]
+      Near-miss gap of 0.5928 units between geometry 34 (start) and geometry 35 (end)
+
+  [87] [HIGH] gap
+      Location: (7065.72, 8609.97)
+      Geometries: [35, 46]
+      Near-miss gap of 0.5928 units between geometry 35 (end) and geometry 46 (end)
+
+  [88] [HIGH] gap
+      Location: (7106.73, 8606.50)
+      Geometries: [37, 38]
+      Near-miss gap of 0.4980 units between geometry 37 (end) and geometry 38 (start)
+
+  [89] [HIGH] gap
+      Location: (7106.73, 8606.50)
+      Geometries: [37, 39]
+      Near-miss gap of 0.4980 units between geometry 37 (end) and geometry 39 (start)
+
+  [90] [HIGH] gap
+      Location: (7106.73, 8606.50)
+      Geometries: [38, 40]
+      Near-miss gap of 0.4980 units between geometry 38 (start) and geometry 40 (start)
+
+  [91] [HIGH] gap
+      Location: (7106.73, 8606.50)
+      Geometries: [38, 39]
+      Near-miss gap of 0.4980 units between geometry 38 (end) and geometry 39 (start)
+
+  [92] [HIGH] gap
+      Location: (7106.73, 8606.50)
+      Geometries: [39, 40]
+      Near-miss gap of 0.4980 units between geometry 39 (start) and geometry 40 (start)
+
+  [93] [HIGH] gap
+      Location: (7104.27, 8612.02)
+      Geometries: [39, 48]
+      Near-miss gap of 0.1897 units between geometry 39 (end) and geometry 48 (start)
+
+  [94] [HIGH] gap
+      Location: (7073.84, 8592.77)
+      Geometries: [42, 45]
+      Near-miss gap of 1.8743 units between geometry 42 (end) and geometry 45 (start)
+
+  [95] [HIGH] gap
+      Location: (7073.11, 8593.87)
+      Geometries: [42, 46]
+      Near-miss gap of 1.0510 units between geometry 42 (end) and geometry 46 (start)
+
+  [96] [HIGH] gap
+      Location: (7073.84, 8592.77)
+      Geometries: [42, 48]
+      Near-miss gap of 1.8743 units between geometry 42 (end) and geometry 48 (end)
+
+  [97] [HIGH] gap
+      Location: (7073.11, 8593.87)
+      Geometries: [42, 49]
+      Near-miss gap of 1.0510 units between geometry 42 (end) and geometry 49 (start)
+
+  [98] [HIGH] gap
+      Location: (7073.84, 8592.77)
+      Geometries: [42, 49]
+      Near-miss gap of 1.8743 units between geometry 42 (end) and geometry 49 (end)
+
+  [99] [HIGH] gap
+      Location: (7073.84, 8592.77)
+      Geometries: [43, 45]
+      Near-miss gap of 1.8743 units between geometry 43 (start) and geometry 45 (start)
+
+  [100] [HIGH] gap
+      Location: (7073.11, 8593.87)
+      Geometries: [43, 46]
+      Near-miss gap of 1.0510 units between geometry 43 (start) and geometry 46 (start)
+
+  [101] [HIGH] gap
+      Location: (7073.84, 8592.77)
+      Geometries: [43, 48]
+      Near-miss gap of 1.8743 units between geometry 43 (start) and geometry 48 (end)
+
+  [102] [HIGH] gap
+      Location: (7073.11, 8593.87)
+      Geometries: [43, 49]
+      Near-miss gap of 1.0510 units between geometry 43 (start) and geometry 49 (start)
+
+  [103] [HIGH] gap
+      Location: (7073.84, 8592.77)
+      Geometries: [43, 49]
+      Near-miss gap of 1.8743 units between geometry 43 (start) and geometry 49 (end)
+
+  [104] [HIGH] gap
+      Location: (7072.05, 8594.46)
+      Geometries: [43, 46]
+      Near-miss gap of 1.3926 units between geometry 43 (end) and geometry 46 (start)
+
+  [105] [HIGH] gap
+      Location: (7072.05, 8594.46)
+      Geometries: [43, 49]
+      Near-miss gap of 1.3926 units between geometry 43 (end) and geometry 49 (start)
+
+  [106] [HIGH] gap
+      Location: (7073.80, 8591.62)
+      Geometries: [45, 47]
+      Near-miss gap of 0.7329 units between geometry 45 (start) and geometry 47 (start)
+
+  [107] [HIGH] gap
+      Location: (7074.09, 8591.18)
+      Geometries: [45, 47]
+      Near-miss gap of 1.3520 units between geometry 45 (start) and geometry 47 (end)
+
+  [108] [HIGH] gap
+      Location: (7073.86, 8591.53)
+      Geometries: [45, 51]
+      Near-miss gap of 0.7921 units between geometry 45 (start) and geometry 51 (start)
+
+  [109] [HIGH] gap
+      Location: (7073.81, 8590.94)
+      Geometries: [45, 47]
+      Near-miss gap of 1.0381 units between geometry 45 (end) and geometry 47 (end)
+
+  [110] [HIGH] gap
+      Location: (7073.80, 8591.62)
+      Geometries: [45, 48]
+      Near-miss gap of 0.7329 units between geometry 45 (end) and geometry 48 (end)
+
+  [111] [HIGH] gap
+      Location: (7073.80, 8591.62)
+      Geometries: [45, 49]
+      Near-miss gap of 0.7329 units between geometry 45 (end) and geometry 49 (end)
+
+  [112] [HIGH] gap
+      Location: (7073.59, 8591.29)
+      Geometries: [45, 51]
+      Near-miss gap of 0.2149 units between geometry 45 (end) and geometry 51 (start)
+
+  [113] [HIGH] gap
+      Location: (7073.80, 8591.62)
+      Geometries: [47, 48]
+      Near-miss gap of 0.7329 units between geometry 47 (start) and geometry 48 (end)
+
+  [114] [HIGH] gap
+      Location: (7073.80, 8591.62)
+      Geometries: [47, 49]
+      Near-miss gap of 0.7329 units between geometry 47 (start) and geometry 49 (end)
+
+  [115] [HIGH] gap
+      Location: (7073.59, 8591.29)
+      Geometries: [47, 51]
+      Near-miss gap of 0.2149 units between geometry 47 (start) and geometry 51 (start)
+
+  [116] [HIGH] gap
+      Location: (7074.09, 8591.18)
+      Geometries: [47, 48]
+      Near-miss gap of 1.3520 units between geometry 47 (end) and geometry 48 (end)
+
+  [117] [HIGH] gap
+      Location: (7074.09, 8591.18)
+      Geometries: [47, 49]
+      Near-miss gap of 1.3520 units between geometry 47 (end) and geometry 49 (end)
+
+  [118] [HIGH] gap
+      Location: (7073.87, 8590.85)
+      Geometries: [47, 51]
+      Near-miss gap of 0.8232 units between geometry 47 (end) and geometry 51 (start)
+
+  [119] [HIGH] gap
+      Location: (7073.86, 8591.53)
+      Geometries: [48, 51]
+      Near-miss gap of 0.7921 units between geometry 48 (end) and geometry 51 (start)
+
+  [120] [HIGH] gap
+      Location: (7073.86, 8591.53)
+      Geometries: [49, 51]
+      Near-miss gap of 0.7921 units between geometry 49 (end) and geometry 51 (start)
+
+  [121] [HIGH] gap
+      Location: (7076.24, 8585.96)
+      Geometries: [50, 52]
+      Near-miss gap of 1.0139 units between geometry 50 (start) and geometry 52 (start)
+
+  [122] [HIGH] gap
+      Location: (7076.24, 8585.96)
+      Geometries: [50, 51]
+      Near-miss gap of 1.0139 units between geometry 50 (end) and geometry 51 (end)
+
+  [123] [HIGH] gap
+      Location: (7076.24, 8585.96)
+      Geometries: [51, 52]
+      Near-miss gap of 1.0139 units between geometry 51 (end) and geometry 52 (start)
+
+  [124] [LOW] short_segment
+      Location: (7233.08, 8684.96)
+      Geometries: [3]
+      Geometry 3 is very short (length=0.1399, threshold=0.5)
+
+  [125] [LOW] short_segment
+      Location: (7104.27, 8612.02)
+      Geometries: [30]
+      Geometry 30 is very short (length=0.1897, threshold=0.5)
+
+  [126] [LOW] short_segment
+      Location: (7106.73, 8606.50)
+      Geometries: [38]
+      Geometry 38 is very short (length=0.4980, threshold=0.5)
+
+  [127] [LOW] dangling_node
+      Location: (7071.42, 8585.63)
+      Geometries: [0]
+      Dangling node at (7071.42, 8585.63) with valence 1 (min required: 2)
+
+  [128] [LOW] dangling_node
+      Location: (7269.55, 8723.35)
+      Geometries: [0]
+      Dangling node at (7269.55, 8723.35) with valence 1 (min required: 2)
+
+  [129] [LOW] dangling_node
+      Location: (7228.94, 8691.70)
+      Geometries: [1]
+      Dangling node at (7228.94, 8691.70) with valence 1 (min required: 2)
+
+  [130] [LOW] dangling_node
+      Location: (7230.26, 8692.30)
+      Geometries: [1]
+      Dangling node at (7230.26, 8692.30) with valence 1 (min required: 2)
+
+  [131] [LOW] dangling_node
+      Location: (7246.57, 8698.13)
+      Geometries: [2]
+      Dangling node at (7246.57, 8698.13) with valence 1 (min required: 2)
+
+  [132] [LOW] dangling_node
+      Location: (7255.51, 8699.10)
+      Geometries: [7]
+      Dangling node at (7255.51, 8699.10) with valence 1 (min required: 2)
+
+  [133] [LOW] dangling_node
+      Location: (7219.24, 8686.15)
+      Geometries: [8]
+      Dangling node at (7219.24, 8686.15) with valence 1 (min required: 2)
+
+  [134] [LOW] dangling_node
+      Location: (7197.90, 8664.08)
+      Geometries: [9]
+      Dangling node at (7197.90, 8664.08) with valence 1 (min required: 2)
+
+  [135] [LOW] dangling_node
+      Location: (7152.46, 8646.69)
+      Geometries: [10]
+      Dangling node at (7152.46, 8646.69) with valence 1 (min required: 2)
+
+  [136] [LOW] dangling_node
+      Location: (7179.10, 8636.29)
+      Geometries: [11]
+      Dangling node at (7179.10, 8636.29) with valence 1 (min required: 2)
+
+  [137] [LOW] dangling_node
+      Location: (7149.31, 8641.78)
+      Geometries: [16]
+      Dangling node at (7149.31, 8641.78) with valence 1 (min required: 2)
+
+  [138] [LOW] dangling_node
+      Location: (7097.05, 8635.48)
+      Geometries: [26]
+      Dangling node at (7097.05, 8635.48) with valence 1 (min required: 2)
+
+  [139] [LOW] dangling_node
+      Location: (7089.69, 8635.35)
+      Geometries: [29]
+      Dangling node at (7089.69, 8635.35) with valence 1 (min required: 2)
+
+  [140] [LOW] dangling_node
+      Location: (7097.89, 8624.08)
+      Geometries: [32]
+      Dangling node at (7097.89, 8624.08) with valence 1 (min required: 2)
+
+  [141] [LOW] dangling_node
+      Location: (7065.33, 8608.77)
+      Geometries: [33]
+      Dangling node at (7065.33, 8608.77) with valence 1 (min required: 2)
+
+  [142] [LOW] dangling_node
+      Location: (7065.59, 8610.24)
+      Geometries: [35]
+      Dangling node at (7065.59, 8610.24) with valence 1 (min required: 2)
+
+  [143] [LOW] dangling_node
+      Location: (7115.15, 8608.00)
+      Geometries: [36]
+      Dangling node at (7115.15, 8608.00) with valence 1 (min required: 2)
+
+  [144] [LOW] dangling_node
+      Location: (7071.48, 8594.86)
+      Geometries: [43]
+      Dangling node at (7071.48, 8594.86) with valence 1 (min required: 2)
+
+  [145] [LOW] dangling_node
+      Location: (7102.21, 8610.01)
+      Geometries: [44]
+      Dangling node at (7102.21, 8610.01) with valence 1 (min required: 2)
+
+  [146] [LOW] dangling_node
+      Location: (7074.10, 8590.51)
+      Geometries: [47]
+      Dangling node at (7074.10, 8590.51) with valence 1 (min required: 2)
+
+  [147] [LOW] dangling_node
+      Location: (7073.64, 8591.20)
+      Geometries: [51]
+      Dangling node at (7073.64, 8591.20) with valence 1 (min required: 2)
+
+  [148] [MEDIUM] ml_anomaly
+      Location: (7174.97, 8651.58)
+      Geometries: [0]
+      Geometry 0 flagged as anomalous by ML (score=-0.2769). Unusual features: ['length(high)', 'num_vertices(high)', 'std_segment_length(high)', 'bounding_box_area(high)']
+
+  [149] [MEDIUM] ml_anomaly
+      Location: (7207.30, 8662.91)
+      Geometries: [12]
+      Geometry 12 flagged as anomalous by ML (score=-0.0730). Unusual features: ['length(high)', 'num_vertices(high)']
+
+  [150] [MEDIUM] ml_anomaly
+      Location: (7150.21, 8643.46)
+      Geometries: [16]
+      Geometry 16 flagged as anomalous by ML (score=-0.1040). Unusual features: ['sinuosity(high)', 'mean_angle_change(high)']
+
+  [151] [MEDIUM] ml_anomaly
+      Location: (7095.56, 8630.98)
+      Geometries: [26]
+      Geometry 26 flagged as anomalous by ML (score=-0.0529). Unusual features: ['sinuosity(high)']
+
+  [152] [MEDIUM] ml_anomaly
+      Location: (7082.47, 8618.44)
+      Geometries: [32]
+      Geometry 32 flagged as anomalous by ML (score=-0.0343). Unusual features: ['mean_segment_length(high)']
+
+  [153] [MEDIUM] ml_anomaly
+      Location: (7080.02, 8616.17)
+      Geometries: [34]
+      Geometry 34 flagged as anomalous by ML (score=-0.0148). Unusual features: ['std_segment_length(high)']
+
+  [154] [MEDIUM] ml_anomaly
+      Location: (7132.95, 8617.08)
+      Geometries: [36]
+      Geometry 36 flagged as anomalous by ML (score=-0.0107). Unusual features: ['combined_pattern']
+
+  [155] [MEDIUM] ml_anomaly
+      Location: (7073.92, 8590.88)
+      Geometries: [47]
+      Geometry 47 flagged as anomalous by ML (score=-0.0208). Unusual features: ['sinuosity(high)', 'mean_angle_change(high)']
+
+========================================================================
+END OF REPORT
+========================================================================
