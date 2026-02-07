@@ -1,7 +1,7 @@
 ========================================================================
    GEOMETRY QA VALIDATION REPORT
 ========================================================================
-Generated: 2026-02-07T03:03:29.163242
+Generated: 2026-02-07T13:31:36.035931
 
 --- DATASET SUMMARY ---
   Total geometries : 54
@@ -764,42 +764,42 @@ Generated: 2026-02-07T03:03:29.163242
   [148] [MEDIUM] ml_anomaly
       Location: (7174.97, 8651.58)
       Geometries: [0]
-      Geometry 0 flagged as anomalous by ML (score=-0.2769). Unusual features: ['length(high)', 'num_vertices(high)', 'std_segment_length(high)', 'bounding_box_area(high)']
+      Geometry 0 flagged as anomalous by ML (score=-0.2773). Unusual features: ['length(high)', 'num_vertices(high)', 'std_segment_length(high)', 'bounding_box_area(high)']
 
   [149] [MEDIUM] ml_anomaly
       Location: (7207.30, 8662.91)
       Geometries: [12]
-      Geometry 12 flagged as anomalous by ML (score=-0.0730). Unusual features: ['length(high)', 'num_vertices(high)']
+      Geometry 12 flagged as anomalous by ML (score=-0.0731). Unusual features: ['length(high)', 'num_vertices(high)']
 
   [150] [MEDIUM] ml_anomaly
       Location: (7150.21, 8643.46)
       Geometries: [16]
-      Geometry 16 flagged as anomalous by ML (score=-0.1040). Unusual features: ['sinuosity(high)', 'mean_angle_change(high)']
+      Geometry 16 flagged as anomalous by ML (score=-0.1038). Unusual features: ['sinuosity(high)', 'mean_angle_change(high)']
 
   [151] [MEDIUM] ml_anomaly
       Location: (7095.56, 8630.98)
       Geometries: [26]
-      Geometry 26 flagged as anomalous by ML (score=-0.0529). Unusual features: ['sinuosity(high)']
+      Geometry 26 flagged as anomalous by ML (score=-0.0530). Unusual features: ['sinuosity(high)']
 
   [152] [MEDIUM] ml_anomaly
       Location: (7082.47, 8618.44)
       Geometries: [32]
-      Geometry 32 flagged as anomalous by ML (score=-0.0343). Unusual features: ['mean_segment_length(high)']
+      Geometry 32 flagged as anomalous by ML (score=-0.0380). Unusual features: ['mean_segment_length(high)']
 
   [153] [MEDIUM] ml_anomaly
       Location: (7080.02, 8616.17)
       Geometries: [34]
-      Geometry 34 flagged as anomalous by ML (score=-0.0148). Unusual features: ['std_segment_length(high)']
+      Geometry 34 flagged as anomalous by ML (score=-0.0127). Unusual features: ['std_segment_length(high)']
 
   [154] [MEDIUM] ml_anomaly
       Location: (7132.95, 8617.08)
       Geometries: [36]
-      Geometry 36 flagged as anomalous by ML (score=-0.0107). Unusual features: ['combined_pattern']
+      Geometry 36 flagged as anomalous by ML (score=-0.0081). Unusual features: ['combined_pattern']
 
   [155] [MEDIUM] ml_anomaly
       Location: (7073.92, 8590.88)
       Geometries: [47]
-      Geometry 47 flagged as anomalous by ML (score=-0.0208). Unusual features: ['sinuosity(high)', 'mean_angle_change(high)']
+      Geometry 47 flagged as anomalous by ML (score=-0.0207). Unusual features: ['sinuosity(high)', 'mean_angle_change(high)']
 
 ========================================================================
 END OF REPORT

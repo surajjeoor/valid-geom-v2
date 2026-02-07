@@ -1,6 +1,6 @@
 {
   "report_metadata": {
-    "generated_at": "2026-02-07T03:03:29.158003",
+    "generated_at": "2026-02-07T13:31:36.021418",
     "tool": "Geometry QA Validator v1.0",
     "description": "Automated quality assurance for cartographic vector data"
   },
@@ -3973,9 +3973,9 @@
         "x": 7174.968438029412,
         "y": 8651.57768329412
       },
-      "description": "Geometry 0 flagged as anomalous by ML (score=-0.2769). Unusual features: ['length(high)', 'num_vertices(high)', 'std_segment_length(high)', 'bounding_box_area(high)']",
+      "description": "Geometry 0 flagged as anomalous by ML (score=-0.2773). Unusual features: ['length(high)', 'num_vertices(high)', 'std_segment_length(high)', 'bounding_box_area(high)']",
       "details": {
-        "anomaly_score": -0.276922,
+        "anomaly_score": -0.277323,
         "features": {
           "length": 244.2501,
           "num_vertices": 34.0,
@@ -4003,9 +4003,9 @@
         "x": 7207.296072538463,
         "y": 8662.912698153845
       },
-      "description": "Geometry 12 flagged as anomalous by ML (score=-0.0730). Unusual features: ['length(high)', 'num_vertices(high)']",
+      "description": "Geometry 12 flagged as anomalous by ML (score=-0.0731). Unusual features: ['length(high)', 'num_vertices(high)']",
       "details": {
-        "anomaly_score": -0.072974,
+        "anomaly_score": -0.073069,
         "features": {
           "length": 72.1557,
           "num_vertices": 13.0,
@@ -4031,9 +4031,9 @@
         "x": 7150.211754666667,
         "y": 8643.462104
       },
-      "description": "Geometry 16 flagged as anomalous by ML (score=-0.1040). Unusual features: ['sinuosity(high)', 'mean_angle_change(high)']",
+      "description": "Geometry 16 flagged as anomalous by ML (score=-0.1038). Unusual features: ['sinuosity(high)', 'mean_angle_change(high)']",
       "details": {
-        "anomaly_score": -0.104038,
+        "anomaly_score": -0.103841,
         "features": {
           "length": 4.9498,
           "num_vertices": 3.0,
@@ -4059,9 +4059,9 @@
         "x": 7095.560343249999,
         "y": 8630.982921375
       },
-      "description": "Geometry 26 flagged as anomalous by ML (score=-0.0529). Unusual features: ['sinuosity(high)']",
+      "description": "Geometry 26 flagged as anomalous by ML (score=-0.0530). Unusual features: ['sinuosity(high)']",
       "details": {
-        "anomaly_score": -0.052874,
+        "anomaly_score": -0.05298,
         "features": {
           "length": 12.5005,
           "num_vertices": 8.0,
@@ -4086,9 +4086,9 @@
         "x": 7082.467937333334,
         "y": 8618.444711666665
       },
-      "description": "Geometry 32 flagged as anomalous by ML (score=-0.0343). Unusual features: ['mean_segment_length(high)']",
+      "description": "Geometry 32 flagged as anomalous by ML (score=-0.0380). Unusual features: ['mean_segment_length(high)']",
       "details": {
-        "anomaly_score": -0.034251,
+        "anomaly_score": -0.037996,
         "features": {
           "length": 34.6143,
           "num_vertices": 3.0,
@@ -4113,9 +4113,9 @@
         "x": 7080.0165468,
         "y": 8616.168805199999
       },
-      "description": "Geometry 34 flagged as anomalous by ML (score=-0.0148). Unusual features: ['std_segment_length(high)']",
+      "description": "Geometry 34 flagged as anomalous by ML (score=-0.0127). Unusual features: ['std_segment_length(high)']",
       "details": {
-        "anomaly_score": -0.014762,
+        "anomaly_score": -0.012703,
         "features": {
           "length": 36.3068,
           "num_vertices": 5.0,
@@ -4140,9 +4140,9 @@
         "x": 7132.949466636364,
         "y": 8617.077575909092
       },
-      "description": "Geometry 36 flagged as anomalous by ML (score=-0.0107). Unusual features: ['combined_pattern']",
+      "description": "Geometry 36 flagged as anomalous by ML (score=-0.0081). Unusual features: ['combined_pattern']",
       "details": {
-        "anomaly_score": -0.010679,
+        "anomaly_score": -0.008134,
         "features": {
           "length": 49.542,
           "num_vertices": 11.0,
@@ -4167,9 +4167,9 @@
         "x": 7073.921971666667,
         "y": 8590.877385666667
       },
-      "description": "Geometry 47 flagged as anomalous by ML (score=-0.0208). Unusual features: ['sinuosity(high)', 'mean_angle_change(high)']",
+      "description": "Geometry 47 flagged as anomalous by ML (score=-0.0207). Unusual features: ['sinuosity(high)', 'mean_angle_change(high)']",
       "details": {
-        "anomaly_score": -0.020786,
+        "anomaly_score": -0.02067,
         "features": {
           "length": 1.1221,
           "num_vertices": 3.0,

@@ -22,6 +22,18 @@ import argparse
 import json
 from datetime import datetime
 
+# Fix encoding for Windows terminals that default to cp1252
+if sys.stdout.encoding != "utf-8":
+    try:
+        sys.stdout.reconfigure(encoding="utf-8")
+    except AttributeError:
+        pass  # Python < 3.7 fallback
+if sys.stderr.encoding != "utf-8":
+    try:
+        sys.stderr.reconfigure(encoding="utf-8")
+    except AttributeError:
+        pass
+
 # Ensure project root is on Python path
 PROJECT_ROOT = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, PROJECT_ROOT)
@@ -104,7 +116,7 @@ def run_validation(input_path: str, output_dir: str = "output") -> dict:
         geometries, all_findings, feature_summary, output_format="json"
     )
     json_path = os.path.join(output_dir, "qa_report.json")
-    with open(json_path, "w") as f:
+    with open(json_path, "w", encoding="utf-8") as f:
         f.write(json_report)
     print(f"   JSON report → {json_path}")
 
@@ -113,7 +125,7 @@ def run_validation(input_path: str, output_dir: str = "output") -> dict:
         geometries, all_findings, feature_summary, output_format="text"
     )
     text_path = os.path.join(output_dir, "qa_report.txt")
-    with open(text_path, "w") as f:
+    with open(text_path, "w", encoding="utf-8") as f:
         f.write(text_report)
     print(f"   Text report → {text_path}")
 
